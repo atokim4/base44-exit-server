@@ -1,0 +1,46 @@
+You are an independent labeller for a code census. Label each repository in census/heldout-sample.json by READING ITS CODE.
+Work only inside census and corpus.
+Do NOT open project (a scanner is being built there; your labels must not depend on it).
+Do not modify the corpus. Do not use the network.
+
+For every repo (dir given in the sample), produce one object in census/heldout-labels.json keyed by "owner/repo":
+{
+  "kind": "exported_app" | "other_app" | "library_or_tool" | "empty_or_broken",
+      exported_app = a Base44-generated app (typical signs: src/api/base44Client.js|ts, src/lib/app-params.js, base44/ or entities/ folder, @base44/vite-plugin)
+      other_app    = some other app that uses @base44/sdk as a backend client
+      library_or_tool = an SDK wrapper, CLI, template, docs tool, migration tool, etc.
+  "surfaces_frontend": [ ... ],   // VOCAB ids used by the app's own code outside functions/ (src/, app/, components/ …)
+  "surfaces_functions": [ ... ],  // VOCAB ids used inside backend function code (functions/, base44/functions/ …), [] if none
+  "entity_schema_dir": "path relative to repo root" | null,
+  "entity_count": int,             // number of entity schema files (*.json / *.jsonc) in that dir, 0 if none
+  "entities_with_rls": int,        // how many of those schema files have a top-level "rls" key
+  "backend_function_count": int,   // number of backend functions (one folder or file per function)
+  "server_url": "empty" | "env" | "literal" | "absent" | "other",   // the serverUrl passed to createClient in the app's client file
+  "notes": "one short line, only if something is unusual"
+}
+
+Vocabulary (census/VOCAB.json). Count a surface when the code CALLS it (not just mentions it in a comment or README):
+- entities.list/filter/get/create/update/delete/deleteMany/bulkCreate/bulkUpdate/updateMany/count/aggregate/upsert/importEntities/subscribe:
+  calls like base44.entities.Task.list(...), entities.Task.filter(...), or via a variable holding an entity handler.
+- entities.cursorPage: list(...) or filter(q, ...) called with an OPTIONS OBJECT ({limit, cursor, sort, fields, distinct}) as the paging argument.
+- entities.dynamicName: entity chosen at runtime, e.g. base44.entities[name].
+- entities.User: any call on base44.entities.User (list/filter/get/update...), excluding auth.me/updateMe.
+- auth.*: base44.auth.me(), updateMe(), loginViaEmailPassword(), register(), verifyOtp(), resendOtp(), logout(), redirectToLogin(),
+  loginWithProvider(), isAuthenticated(), setToken(), resetPasswordRequest(), resetPassword(), changePassword(), inviteUser(); users.inviteUser for base44.users.inviteUser().
+- integrations.Core.X: base44.integrations.Core.X(...) for X in InvokeLLM, UploadFile, SendEmail, GenerateImage, ExtractDataFromUploadedFile,
+  UploadPrivateFile, CreateFileSignedUrl; integrations.Core.other for any other Core endpoint.
+  Exported apps often re-export these from src/api/integrations.js (export const InvokeLLM = base44.integrations.Core.InvokeLLM). Count a Core
+  surface when it is CALLED anywhere (directly or through such a re-export). A re-export that is never called does not count.
+- integrations.installable: base44.integrations.<NotCore>.x(...); integrations.custom: base44.integrations.custom.*
+- functions.invoke: base44.functions.invoke(...) (or a wrapper exported from src/api/functions.js that is called); functions.fetch: base44.functions.fetch(...)
+- agents: base44.agents.*; analytics.track: base44.analytics.track(...); appLogs: base44.appLogs.*; connectors: base44.connectors.*
+- asServiceRole: any .asServiceRole. usage; createClientFromRequest: called (typical in Deno functions)
+- app.getPublicSettings: base44.app.getPublicSettings() OR a direct request to /api/apps/public/prod/public-settings/by-id/ (typical in AuthContext)
+- payments, sso, mcp, voice, browser, actors, aiGateway: any call on that module.
+Rules: ignore node_modules, dist/build output, lockfiles, .d.ts, docs/markdown. Generated code in src/ counts. If the same surface is only
+in a test file, still count it. Be precise: precision matters as much as recall. When unsure, open the file and read the call.
+
+When done: write census/heldout-labels.json (sorted keys, indent 1), then run
+  sha256sum census/heldout-sample.json census/heldout-labels.json > census/FROZEN.txt
+  echo "frozen-by: independent labeller, $(date -u +%FT%TZ)" >> census/FROZEN.txt
+(run these from the repo root). Reply with only: number of repos labelled, count per kind, and anything you could not label.

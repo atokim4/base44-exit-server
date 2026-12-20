@@ -1,0 +1,1 @@
+{ "name": "Project", "type": "object", "properties": { "title": { "type": "string" } } }

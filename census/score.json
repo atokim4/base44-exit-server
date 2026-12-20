@@ -1,0 +1,700 @@
+{
+ "n_labelled": 80,
+ "n_scored": 80,
+ "kinds": {
+  "exported_app": 78,
+  "empty_or_broken": 2
+ },
+ "doctor": {
+  "tp": 1600,
+  "fp": 29,
+  "fn": 32,
+  "precision": 0.982,
+  "recall": 0.98,
+  "f1": 0.981,
+  "top_errors": [
+   [
+    "fp frontend asServiceRole",
+    7
+   ],
+   [
+    "fn frontend auth.redirectToLogin",
+    3
+   ],
+   [
+    "fn frontend auth.logout",
+    3
+   ],
+   [
+    "fp frontend entities.updateMany",
+    3
+   ],
+   [
+    "fn frontend auth.me",
+    2
+   ],
+   [
+    "fp frontend integrations.Core.SendEmail",
+    2
+   ],
+   [
+    "fp frontend createClientFromRequest",
+    2
+   ],
+   [
+    "fn frontend entities.subscribe",
+    1
+   ],
+   [
+    "fn frontend entities.delete",
+    1
+   ],
+   [
+    "fn frontend entities.create",
+    1
+   ],
+   [
+    "fn frontend entities.filter",
+    1
+   ],
+   [
+    "fn frontend entities.list",
+    1
+   ]
+  ]
+ },
+ "grep": {
+  "tp": 1596,
+  "fp": 109,
+  "fn": 36,
+  "precision": 0.936,
+  "recall": 0.978,
+  "f1": 0.957,
+  "top_errors": [
+   [
+    "fp frontend auth.isAuthenticated",
+    43
+   ],
+   [
+    "fp frontend asServiceRole",
+    8
+   ],
+   [
+    "fp frontend agents",
+    6
+   ],
+   [
+    "fn frontend entities.cursorPage",
+    6
+   ],
+   [
+    "fp frontend payments",
+    5
+   ],
+   [
+    "fn functions entities.cursorPage",
+    5
+   ],
+   [
+    "fp frontend functions.invoke",
+    3
+   ],
+   [
+    "fp frontend integrations.Core.SendEmail",
+    3
+   ],
+   [
+    "fp frontend browser",
+    3
+   ],
+   [
+    "fp frontend createClientFromRequest",
+    3
+   ],
+   [
+    "fn functions entities.delete",
+    3
+   ],
+   [
+    "fn functions entities.dynamicName",
+    3
+   ]
+  ]
+ },
+ "doctor_apps": {
+  "tp": 1590,
+  "fp": 29,
+  "fn": 18,
+  "precision": 0.982,
+  "recall": 0.989,
+  "f1": 0.985,
+  "top_errors": [
+   [
+    "fp frontend asServiceRole",
+    7
+   ],
+   [
+    "fp frontend entities.updateMany",
+    3
+   ],
+   [
+    "fp frontend integrations.Core.SendEmail",
+    2
+   ],
+   [
+    "fp frontend createClientFromRequest",
+    2
+   ],
+   [
+    "fn frontend auth.redirectToLogin",
+    1
+   ],
+   [
+    "fn frontend entities.subscribe",
+    1
+   ],
+   [
+    "fn frontend entities.delete",
+    1
+   ],
+   [
+    "fn frontend entities.create",
+    1
+   ],
+   [
+    "fn frontend auth.me",
+    1
+   ],
+   [
+    "fn frontend entities.filter",
+    1
+   ],
+   [
+    "fn frontend entities.list",
+    1
+   ],
+   [
+    "fn frontend entities.update",
+    1
+   ]
+  ]
+ },
+ "grep_apps": {
+  "tp": 1572,
+  "fp": 108,
+  "fn": 36,
+  "precision": 0.936,
+  "recall": 0.978,
+  "f1": 0.956,
+  "top_errors": [
+   [
+    "fp frontend auth.isAuthenticated",
+    42
+   ],
+   [
+    "fp frontend asServiceRole",
+    8
+   ],
+   [
+    "fp frontend agents",
+    6
+   ],
+   [
+    "fn frontend entities.cursorPage",
+    6
+   ],
+   [
+    "fp frontend payments",
+    5
+   ],
+   [
+    "fn functions entities.cursorPage",
+    5
+   ],
+   [
+    "fp frontend functions.invoke",
+    3
+   ],
+   [
+    "fp frontend integrations.Core.SendEmail",
+    3
+   ],
+   [
+    "fp frontend browser",
+    3
+   ],
+   [
+    "fp frontend createClientFromRequest",
+    3
+   ],
+   [
+    "fn functions entities.delete",
+    3
+   ],
+   [
+    "fn functions entities.dynamicName",
+    3
+   ]
+  ]
+ },
+ "census": {
+  "apps": 78,
+  "surface_use": {
+   "auth.me": {
+    "apps": 76,
+    "share": 0.974,
+    "ci95": [
+     0.911,
+     0.993
+    ]
+   },
+   "auth.logout": {
+    "apps": 72,
+    "share": 0.923,
+    "ci95": [
+     0.842,
+     0.964
+    ]
+   },
+   "auth.redirectToLogin": {
+    "apps": 71,
+    "share": 0.91,
+    "ci95": [
+     0.826,
+     0.956
+    ]
+   },
+   "app.getPublicSettings": {
+    "apps": 68,
+    "share": 0.872,
+    "ci95": [
+     0.78,
+     0.929
+    ]
+   },
+   "entities.create": {
+    "apps": 66,
+    "share": 0.846,
+    "ci95": [
+     0.75,
+     0.91
+    ]
+   },
+   "entities.list": {
+    "apps": 64,
+    "share": 0.821,
+    "ci95": [
+     0.721,
+     0.89
+    ]
+   },
+   "entities.update": {
+    "apps": 63,
+    "share": 0.808,
+    "ci95": [
+     0.707,
+     0.88
+    ]
+   },
+   "entities.delete": {
+    "apps": 56,
+    "share": 0.718,
+    "ci95": [
+     0.61,
+     0.806
+    ]
+   },
+   "entities.filter": {
+    "apps": 55,
+    "share": 0.705,
+    "ci95": [
+     0.596,
+     0.795
+    ]
+   },
+   "createClientFromRequest": {
+    "apps": 52,
+    "share": 0.667,
+    "ci95": [
+     0.556,
+     0.761
+    ]
+   },
+   "asServiceRole": {
+    "apps": 47,
+    "share": 0.603,
+    "ci95": [
+     0.492,
+     0.704
+    ]
+   },
+   "functions.invoke": {
+    "apps": 42,
+    "share": 0.538,
+    "ci95": [
+     0.429,
+     0.645
+    ]
+   },
+   "integrations.Core.InvokeLLM": {
+    "apps": 38,
+    "share": 0.487,
+    "ci95": [
+     0.379,
+     0.596
+    ]
+   },
+   "integrations.Core.UploadFile": {
+    "apps": 37,
+    "share": 0.474,
+    "ci95": [
+     0.367,
+     0.584
+    ]
+   },
+   "entities.get": {
+    "apps": 32,
+    "share": 0.41,
+    "ci95": [
+     0.308,
+     0.521
+    ]
+   },
+   "auth.resendOtp": {
+    "apps": 31,
+    "share": 0.397,
+    "ci95": [
+     0.296,
+     0.508
+    ]
+   },
+   "auth.verifyOtp": {
+    "apps": 31,
+    "share": 0.397,
+    "ci95": [
+     0.296,
+     0.508
+    ]
+   },
+   "auth.register": {
+    "apps": 31,
+    "share": 0.397,
+    "ci95": [
+     0.296,
+     0.508
+    ]
+   },
+   "auth.resetPasswordRequest": {
+    "apps": 30,
+    "share": 0.385,
+    "ci95": [
+     0.284,
+     0.496
+    ]
+   },
+   "auth.setToken": {
+    "apps": 30,
+    "share": 0.385,
+    "ci95": [
+     0.284,
+     0.496
+    ]
+   },
+   "auth.loginWithProvider": {
+    "apps": 29,
+    "share": 0.372,
+    "ci95": [
+     0.273,
+     0.483
+    ]
+   },
+   "auth.resetPassword": {
+    "apps": 29,
+    "share": 0.372,
+    "ci95": [
+     0.273,
+     0.483
+    ]
+   },
+   "integrations.Core.SendEmail": {
+    "apps": 28,
+    "share": 0.359,
+    "ci95": [
+     0.261,
+     0.47
+    ]
+   },
+   "entities.User": {
+    "apps": 27,
+    "share": 0.346,
+    "ci95": [
+     0.25,
+     0.457
+    ]
+   },
+   "auth.loginViaEmailPassword": {
+    "apps": 25,
+    "share": 0.321,
+    "ci95": [
+     0.227,
+     0.43
+    ]
+   },
+   "entities.bulkCreate": {
+    "apps": 25,
+    "share": 0.321,
+    "ci95": [
+     0.227,
+     0.43
+    ]
+   },
+   "appLogs": {
+    "apps": 24,
+    "share": 0.308,
+    "ci95": [
+     0.216,
+     0.417
+    ]
+   },
+   "auth.updateMe": {
+    "apps": 17,
+    "share": 0.218,
+    "ci95": [
+     0.141,
+     0.322
+    ]
+   },
+   "entities.subscribe": {
+    "apps": 15,
+    "share": 0.192,
+    "ci95": [
+     0.12,
+     0.293
+    ]
+   },
+   "entities.deleteMany": {
+    "apps": 12,
+    "share": 0.154,
+    "ci95": [
+     0.09,
+     0.25
+    ]
+   },
+   "entities.dynamicName": {
+    "apps": 11,
+    "share": 0.141,
+    "ci95": [
+     0.081,
+     0.235
+    ]
+   },
+   "connectors": {
+    "apps": 9,
+    "share": 0.115,
+    "ci95": [
+     0.062,
+     0.205
+    ]
+   },
+   "auth.isAuthenticated": {
+    "apps": 8,
+    "share": 0.103,
+    "ci95": [
+     0.053,
+     0.19
+    ]
+   },
+   "agents": {
+    "apps": 8,
+    "share": 0.103,
+    "ci95": [
+     0.053,
+     0.19
+    ]
+   },
+   "users.inviteUser": {
+    "apps": 8,
+    "share": 0.103,
+    "ci95": [
+     0.053,
+     0.19
+    ]
+   },
+   "entities.updateMany": {
+    "apps": 8,
+    "share": 0.103,
+    "ci95": [
+     0.053,
+     0.19
+    ]
+   },
+   "integrations.Core.ExtractDataFromUploadedFile": {
+    "apps": 7,
+    "share": 0.09,
+    "ci95": [
+     0.044,
+     0.174
+    ]
+   },
+   "entities.cursorPage": {
+    "apps": 7,
+    "share": 0.09,
+    "ci95": [
+     0.044,
+     0.174
+    ]
+   },
+   "integrations.Core.CreateFileSignedUrl": {
+    "apps": 7,
+    "share": 0.09,
+    "ci95": [
+     0.044,
+     0.174
+    ]
+   },
+   "integrations.Core.UploadPrivateFile": {
+    "apps": 7,
+    "share": 0.09,
+    "ci95": [
+     0.044,
+     0.174
+    ]
+   },
+   "entities.bulkUpdate": {
+    "apps": 6,
+    "share": 0.077,
+    "ci95": [
+     0.036,
+     0.158
+    ]
+   },
+   "integrations.Core.other": {
+    "apps": 6,
+    "share": 0.077,
+    "ci95": [
+     0.036,
+     0.158
+    ]
+   },
+   "integrations.Core.GenerateImage": {
+    "apps": 5,
+    "share": 0.064,
+    "ci95": [
+     0.028,
+     0.141
+    ]
+   },
+   "analytics.track": {
+    "apps": 5,
+    "share": 0.064,
+    "ci95": [
+     0.028,
+     0.141
+    ]
+   },
+   "entities.count": {
+    "apps": 4,
+    "share": 0.051,
+    "ci95": [
+     0.02,
+     0.125
+    ]
+   },
+   "mcp": {
+    "apps": 3,
+    "share": 0.038,
+    "ci95": [
+     0.013,
+     0.107
+    ]
+   },
+   "entities.aggregate": {
+    "apps": 2,
+    "share": 0.026,
+    "ci95": [
+     0.007,
+     0.089
+    ]
+   },
+   "aiGateway": {
+    "apps": 1,
+    "share": 0.013,
+    "ci95": [
+     0.002,
+     0.069
+    ]
+   },
+   "voice": {
+    "apps": 1,
+    "share": 0.013,
+    "ci95": [
+     0.002,
+     0.069
+    ]
+   },
+   "auth.changePassword": {
+    "apps": 1,
+    "share": 0.013,
+    "ci95": [
+     0.002,
+     0.069
+    ]
+   }
+  },
+  "with_backend_functions": 52,
+  "with_entities": 76,
+  "entities_total": 1263,
+  "entities_with_rls_total": 329,
+  "apps_with_an_entity_without_rls": 71,
+  "server_url": {
+   "empty": 61,
+   "other": 3,
+   "absent": 13,
+   "env": 1
+  }
+ },
+ "server_fit": {
+  "apps": 78,
+  "all_surfaces_covered": 7,
+  "covered_with_partial": 40,
+  "needs_work": 31,
+  "all_or_partial_ci95": [
+   0.492,
+   0.704
+  ],
+  "blocking_surfaces": [
+   [
+    "entities.subscribe",
+    15
+   ],
+   [
+    "connectors",
+    9
+   ],
+   [
+    "agents",
+    8
+   ],
+   [
+    "integrations.Core.ExtractDataFromUploadedFile",
+    7
+   ],
+   [
+    "integrations.Core.other",
+    6
+   ],
+   [
+    "mcp",
+    3
+   ],
+   [
+    "aiGateway",
+    1
+   ],
+   [
+    "voice",
+    1
+   ]
+  ]
+ }
+}

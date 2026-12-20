@@ -1,0 +1,8 @@
+doctor frozen at project commit 105dba0 before held-out labels were opened (2026-12-20T05:47:32Z)
+1b8cacbb80f4f797130831c5b48d1c492464c0e3ff2f83e543a3ae3df21b7499  ../project/src/doctor/cli.ts
+1bc893e4d3a22e233725589cc2709129897154627a464b65d7202d438800776e  ../project/src/doctor/coverage.ts
+90140e7748a88599c7bba0f8c62c30b3ca4a3a0e5ecbd8a9a1dcb7b183f84fc4  ../project/src/doctor/report.ts
+19fe5a327642732ddeda46f66d051ef8a5f3354b27d9b49dc13b95110af97ff0  ../project/src/doctor/scan.ts
+c6964935053ba608caf2702c1db10c0b9fef6a1cbabcfd979ab183c2a008e805  grep_baseline.py
+92ce17f2aecbc8adafe550884a6eb8fef175f5e4a083f8145fd81f22bdccbd38  run_tools.ts
+cdc23af487c9799c1fc8012392bd2ad156f031ab44c63cf68b6ebb3faafa71db  heldout-predictions.json

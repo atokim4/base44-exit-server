@@ -1,0 +1,48 @@
+{
+  "name": "base44-exit-server",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Self-hosted, API-compatible backend for apps exported from Base44: the unmodified @base44/sdk talks to your own Postgres by changing serverUrl.",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "bin": {
+    "base44-exit-server": "bin/server.ts",
+    "base44-doctor": "bin/doctor.ts"
+  },
+  "scripts": {
+    "start": "node src/main.ts",
+    "import": "node src/cli.ts import",
+    "doctor": "node src/doctor/cli.ts",
+    "e2e": "bash e2e/prepare-typenquiz.sh && node e2e/typenquiz.ts",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit && tsc --noEmit -p test"
+  },
+  "dependencies": {
+    "@base44/sdk": "0.8.67",
+    "@hono/node-server": "^2.1.13",
+    "aws4fetch": "^1.0.20",
+    "hono": "^5.0.3",
+    "nodemailer": "^10.6.8",
+    "oxc-parser": "^0.163.0",
+    "pg": "^8.23.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.8",
+    "@types/nodemailer": "^8.0.2",
+    "@types/pg": "^8.23.1",
+    "@types/smtp-server": "^3.5.13",
+    "ajv": "^8.20.0",
+    "ajv-formats": "^3.0.1",
+    "embedded-postgres": "18.7.0-beta.19",
+    "fast-check": "^5.0.1",
+    "mingo": "^7.2.8",
+    "playwright-core": "^1.66.1",
+    "smtp-server": "^3.22.1",
+    "ts-json-schema-generator": "^3.0.0",
+    "typescript": "^7.1.2",
+    "vitest": "^5.1.2"
+  }
+}

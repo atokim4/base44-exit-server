@@ -1,0 +1,518 @@
+{
+ "sdkVersion": "0.8.67",
+ "$schema": "http://json-schema.org/draft-07/schema#",
+ "definitions": {
+  "ServerEntityFields": {
+   "type": "object",
+   "properties": {
+    "id": {
+     "type": "string"
+    },
+    "created_date": {
+     "type": "string"
+    },
+    "updated_date": {
+     "type": "string"
+    },
+    "created_by": {
+     "type": [
+      "string",
+      "null"
+     ]
+    },
+    "created_by_id": {
+     "type": [
+      "string",
+      "null"
+     ]
+    },
+    "is_sample": {
+     "type": "boolean"
+    }
+   },
+   "required": [
+    "id",
+    "created_date",
+    "updated_date"
+   ],
+   "additionalProperties": false,
+   "description": "Copy of the SDK's internal `interface ServerEntityFields` (dist/modules/entities.types.d.ts, not exported). test/sdk-schemas.test.ts fails if the copy drifts from the installed SDK."
+  },
+  "ProbeRecord": {
+   "type": "object",
+   "additionalProperties": false,
+   "properties": {
+    "id": {
+     "type": "string"
+    },
+    "created_date": {
+     "type": "string"
+    },
+    "updated_date": {
+     "type": "string"
+    },
+    "created_by": {
+     "type": [
+      "string",
+      "null"
+     ]
+    },
+    "created_by_id": {
+     "type": [
+      "string",
+      "null"
+     ]
+    },
+    "is_sample": {
+     "type": "boolean"
+    },
+    "title": {
+     "type": "string"
+    },
+    "status": {
+     "type": "string"
+    },
+    "priority": {
+     "type": "number"
+    },
+    "tags": {
+     "type": "array",
+     "items": {
+      "type": "string"
+     }
+    }
+   },
+   "required": [
+    "created_date",
+    "id",
+    "title",
+    "updated_date"
+   ],
+   "description": "A record as the SDK types it: your fields plus the server fields (EntityRecord = registry type & ServerEntityFields)."
+  },
+  "ProbeArray": {
+   "type": "array",
+   "items": {
+    "$ref": "#/definitions/ProbeRecord"
+   }
+  },
+  "ProbePage": {
+   "$ref": "#/definitions/EntityPage%3CProbeRecord%3E"
+  },
+  "EntityPage<ProbeRecord>": {
+   "type": "object",
+   "properties": {
+    "items": {
+     "type": "array",
+     "items": {
+      "$ref": "#/definitions/ProbeRecord"
+     },
+     "description": "The page's items. Without `distinct`, these are records in the requested sort order. With `distinct`, these are that field's distinct values instead of records, in ascending order."
+    },
+    "next_cursor": {
+     "type": [
+      "string",
+      "null"
+     ],
+     "description": "A cursor for the next page, or `null` on the last page. Pass it as `cursor` to keep paging."
+    },
+    "has_more": {
+     "type": "boolean",
+     "description": "Whether records remain after this page."
+    }
+   },
+   "required": [
+    "items",
+    "next_cursor",
+    "has_more"
+   ],
+   "additionalProperties": false,
+   "description": "One page of items, with a cursor to continue."
+  },
+  "ProbeDistinctPage": {
+   "$ref": "#/definitions/EntityPage%3Cstring%3E"
+  },
+  "EntityPage<string>": {
+   "type": "object",
+   "properties": {
+    "items": {
+     "type": "array",
+     "items": {
+      "type": "string"
+     },
+     "description": "The page's items. Without `distinct`, these are records in the requested sort order. With `distinct`, these are that field's distinct values instead of records, in ascending order."
+    },
+    "next_cursor": {
+     "type": [
+      "string",
+      "null"
+     ],
+     "description": "A cursor for the next page, or `null` on the last page. Pass it as `cursor` to keep paging."
+    },
+    "has_more": {
+     "type": "boolean",
+     "description": "Whether records remain after this page."
+    }
+   },
+   "required": [
+    "items",
+    "next_cursor",
+    "has_more"
+   ],
+   "additionalProperties": false,
+   "description": "One page of items, with a cursor to continue."
+  },
+  "ProbeUpsert": {
+   "$ref": "#/definitions/EntityUpsertResult%3CProbeRecord%3E"
+  },
+  "EntityUpsertResult<ProbeRecord>": {
+   "type": "object",
+   "properties": {
+    "created": {
+     "type": "number",
+     "description": "Number of records that were created."
+    },
+    "updated": {
+     "type": "number",
+     "description": "Number of existing records that were updated."
+    },
+    "records": {
+     "type": "array",
+     "items": {
+      "$ref": "#/definitions/ProbeRecord"
+     },
+     "description": "The written records, created and updated, as they now exist."
+    }
+   },
+   "required": [
+    "created",
+    "updated",
+    "records"
+   ],
+   "additionalProperties": false,
+   "description": "Result returned by  {@linkcode  EntityHandler.upsert upsert() } ."
+  },
+  "ProbeImport": {
+   "$ref": "#/definitions/ImportResult%3CProbeRecord%3E"
+  },
+  "ImportResult<ProbeRecord>": {
+   "type": "object",
+   "properties": {
+    "status": {
+     "type": "string",
+     "enum": [
+      "success",
+      "error"
+     ],
+     "description": "Status of the import operation."
+    },
+    "details": {
+     "type": [
+      "string",
+      "null"
+     ],
+     "description": "Details message, e.g., \"Successfully imported 3 entities with RLS enforcement\"."
+    },
+    "output": {
+     "anyOf": [
+      {
+       "type": "array",
+       "items": {
+        "$ref": "#/definitions/ProbeRecord"
+       }
+      },
+      {
+       "type": "null"
+      }
+     ],
+     "description": "Array of created entity objects when successful, or null on error."
+    }
+   },
+   "required": [
+    "status",
+    "details",
+    "output"
+   ],
+   "additionalProperties": false,
+   "description": "Result returned when importing entities from a file."
+  },
+  "SdkUser": {
+   "$ref": "#/definitions/User"
+  },
+  "User": {
+   "type": "object",
+   "properties": {
+    "id": {
+     "type": "string",
+     "description": "Unique user identifier."
+    },
+    "created_date": {
+     "type": "string",
+     "description": "When the user was created."
+    },
+    "updated_date": {
+     "type": "string",
+     "description": "When the user was last updated."
+    },
+    "email": {
+     "type": "string",
+     "description": "User's email address."
+    },
+    "full_name": {
+     "type": [
+      "string",
+      "null"
+     ],
+     "description": "User's full name."
+    },
+    "disabled": {
+     "type": [
+      "boolean",
+      "null"
+     ],
+     "description": "Whether the user is disabled."
+    },
+    "is_verified": {
+     "type": "boolean",
+     "description": "Whether the user's email has been verified."
+    },
+    "app_id": {
+     "type": "string",
+     "description": "The app ID this user belongs to."
+    },
+    "is_service": {
+     "type": "boolean",
+     "description": "Whether this is a service account."
+    },
+    "_app_role": {
+     "type": "string",
+     "description": "Internal app role."
+    },
+    "role": {
+     "type": "string",
+     "description": "User's role in the app. Roles are configured in the app settings and determine the user's permissions and access levels."
+    }
+   },
+   "required": [
+    "id",
+    "created_date",
+    "updated_date",
+    "email",
+    "full_name",
+    "disabled",
+    "is_verified",
+    "app_id",
+    "is_service",
+    "_app_role",
+    "role"
+   ],
+   "additionalProperties": {
+    "description": "Additional custom fields defined in the user schema. Any custom properties added to the user schema in the app will be available here with their configured types and values."
+   },
+   "description": "An authenticated user."
+  },
+  "SdkLogin": {
+   "$ref": "#/definitions/LoginResponse"
+  },
+  "LoginResponse": {
+   "type": "object",
+   "properties": {
+    "access_token": {
+     "type": "string",
+     "description": "JWT access token for authentication."
+    },
+    "user": {
+     "$ref": "#/definitions/User",
+     "description": "User information."
+    }
+   },
+   "required": [
+    "access_token",
+    "user"
+   ],
+   "additionalProperties": false,
+   "description": "Response from login endpoints containing user information and access token."
+  },
+  "SdkDelete": {
+   "$ref": "#/definitions/DeleteResult"
+  },
+  "DeleteResult": {
+   "type": "object",
+   "properties": {
+    "success": {
+     "type": "boolean",
+     "description": "Whether the deletion was successful."
+    }
+   },
+   "required": [
+    "success"
+   ],
+   "additionalProperties": false,
+   "description": "Result returned when deleting a single entity."
+  },
+  "SdkDeleteMany": {
+   "$ref": "#/definitions/DeleteManyResult"
+  },
+  "DeleteManyResult": {
+   "type": "object",
+   "properties": {
+    "success": {
+     "type": "boolean",
+     "description": "Whether the deletion was successful."
+    },
+    "deleted": {
+     "type": "number",
+     "description": "Number of entities that were deleted."
+    }
+   },
+   "required": [
+    "success",
+    "deleted"
+   ],
+   "additionalProperties": false,
+   "description": "Result returned when deleting multiple entities."
+  },
+  "SdkUpdateMany": {
+   "$ref": "#/definitions/UpdateManyResult"
+  },
+  "UpdateManyResult": {
+   "type": "object",
+   "properties": {
+    "success": {
+     "type": "boolean",
+     "description": "Whether the operation was successful."
+    },
+    "updated": {
+     "type": "number",
+     "description": "Number of entities that were updated."
+    },
+    "has_more": {
+     "type": "boolean",
+     "description": "Whether there are more entities matching the query that were not updated in this batch. When `true`, call `updateMany` again with the same query to update the next batch."
+    }
+   },
+   "required": [
+    "success",
+    "updated",
+    "has_more"
+   ],
+   "additionalProperties": false,
+   "description": "Result returned when updating multiple entities using a query."
+  },
+  "SdkAggregate": {
+   "$ref": "#/definitions/EntityAggregateResult"
+  },
+  "EntityAggregateResult": {
+   "type": "object",
+   "properties": {
+    "rows": {
+     "type": "array",
+     "items": {
+      "type": "object"
+     },
+     "description": "One row per group. Each row has the group fields by name, then `count`, `sum_<field>`, `avg_<field>`, `min_<field>`, `max_<field>` or `count_distinct_<field>`."
+    },
+    "truncated": {
+     "type": "boolean",
+     "description": "Set to `true` when more groups exist than `limit` allowed."
+    }
+   },
+   "required": [
+    "rows",
+    "truncated"
+   ],
+   "additionalProperties": false,
+   "description": "Rows returned by  {@linkcode  EntityHandler.aggregate aggregate() } ."
+  },
+  "SdkUploadFile": {
+   "$ref": "#/definitions/UploadFileResult"
+  },
+  "UploadFileResult": {
+   "type": "object",
+   "properties": {
+    "file_url": {
+     "type": "string",
+     "description": "URL of the uploaded file."
+    }
+   },
+   "required": [
+    "file_url"
+   ],
+   "additionalProperties": false
+  },
+  "SdkUploadPrivateFile": {
+   "$ref": "#/definitions/UploadPrivateFileResult"
+  },
+  "UploadPrivateFileResult": {
+   "type": "object",
+   "properties": {
+    "file_uri": {
+     "type": "string",
+     "description": "URI of the uploaded private file, used to create a signed URL."
+    }
+   },
+   "required": [
+    "file_uri"
+   ],
+   "additionalProperties": false
+  },
+  "SdkSignedUrl": {
+   "$ref": "#/definitions/CreateFileSignedUrlResult"
+  },
+  "CreateFileSignedUrlResult": {
+   "type": "object",
+   "properties": {
+    "signed_url": {
+     "type": "string",
+     "description": "Temporary signed URL to access the private file."
+    }
+   },
+   "required": [
+    "signed_url"
+   ],
+   "additionalProperties": false
+  },
+  "SdkGenerateImage": {
+   "$ref": "#/definitions/GenerateImageResult"
+  },
+  "GenerateImageResult": {
+   "type": "object",
+   "properties": {
+    "url": {
+     "type": "string",
+     "description": "URL of the generated image."
+    }
+   },
+   "required": [
+    "url"
+   ],
+   "additionalProperties": false
+  },
+  "SdkPublicSettings": {
+   "$ref": "#/definitions/AppPublicSettingsResponse"
+  },
+  "AppPublicSettingsResponse": {
+   "type": "object",
+   "properties": {
+    "id": {
+     "type": "string",
+     "description": "The app's ID."
+    },
+    "public_settings": {
+     "$ref": "#/definitions/AppPublicSettings",
+     "description": "The app's visibility. For supported values, see [`AppPublicSettings`](#apppublicsettings)."
+    }
+   },
+   "required": [
+    "id",
+    "public_settings"
+   ],
+   "additionalProperties": false,
+   "description": "The app's public settings."
+  },
+  "AppPublicSettings": {
+   "type": "string",
+   "description": "The app's [visibility](/Setting-up-your-app/Managing-access#setting-your-app-visibility).\n\nYou can set and manage the app's visibility in the app's dashboard or with the Base44 CLI [`visibility`](/developers/references/cli/commands/visibility) command.\n\nThe following table shows the supported values and the visibility each one represents:\n\n| Value | Visibility | | --- | --- | | `private_with_login` | **Private**: Only [invited users](/Setting-up-your-app/Managing-access#inviting-users-to-your-app) | | `workspace_with_login` | **Workspace**: Users in your Base44 [workspace](/documentation/account-and-billing/about-workspaces) | | `public_with_login` | **Public (login required)**: Visitors must log in | | `public_without_login` | **Public (no login)**: Anyone |\n\n<Note> If your workspace [enforces SSO for apps](/Enterprise/Enterprise-SSO-and-app-visibility), apps set to `public_without_login` also require sign-in. </Note>"
+  }
+ }
+}

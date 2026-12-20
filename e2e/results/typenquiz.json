@@ -1,0 +1,73 @@
+{
+ "app": "Martin-Christian/typenquiz",
+ "license": "MIT",
+ "commit": "d0f0ffe0e47ccbf82691cc2cd1d13742bfab1993",
+ "sourceEdits": 0,
+ "env": {
+  "VITE_BASE44_APP_ID": "typenquiz-local"
+ },
+ "steps": [
+  {
+   "step": "BEFORE: exported build with no Base44 backend is an empty shell (no sign-in, no data, no admin tools)",
+   "ok": true,
+   "detail": "5 /api calls failed: POST /api/apps/typenquiz-local/analytics/track/batch, POST /api/app-logs/typenquiz-local/log-user-in-app/home, GET /api/apps/public/prod/public-settings/by-id/typenquiz-local, GET /api/apps/typenquiz-local/entities/Quiz",
+   "screenshot": "before.png"
+  },
+  {
+   "step": "AFTER: same build on base44-exit-server redirects to the hosted /login",
+   "ok": true,
+   "detail": "/login",
+   "screenshot": "after-1-login.png"
+  },
+  {
+   "step": "register on the hosted page; first user becomes admin; back in the app with a token",
+   "ok": true,
+   "detail": "admin dashboard visible, token in localStorage, URL clean",
+   "screenshot": "after-2-dashboard-empty.png"
+  },
+  {
+   "step": "create a quiz in the builder (entities.Quiz.create) and see it on the dashboard (list)",
+   "ok": true,
+   "detail": "quiz listed after reload",
+   "screenshot": "after-3-dashboard-quiz.png"
+  },
+  {
+   "step": "the record is in Postgres with Base44 server fields and the creator",
+   "ok": true,
+   "detail": "id 6b276de01b5efddd5183d245, created_by owner@example.com"
+  },
+  {
+   "step": "logout goes through the server and returns to the login page",
+   "ok": true,
+   "detail": "signed out"
+  },
+  {
+   "step": "the backend function loaded unmodified (Deno.serve on Node)",
+   "ok": true,
+   "detail": "app typenquiz-local: 5 entities, 1 functions, listening on :34677"
+  }
+ ],
+ "apiFailures": [],
+ "expectedAuthRequired": 2,
+ "beforeApiFailures": [
+  "404 POST /api/apps/typenquiz-local/analytics/track/batch",
+  "404 POST /api/app-logs/typenquiz-local/log-user-in-app/home",
+  "404 GET /api/apps/public/prod/public-settings/by-id/typenquiz-local",
+  "404 GET /api/apps/typenquiz-local/entities/Quiz",
+  "404 GET /api/apps/typenquiz-local/entities/Quiz"
+ ],
+ "consoleErrors": [
+  "Failed to load resource: the server responded with a status of 404 (Not Found)",
+  "Failed to load resource: the server responded with a status of 404 (Not Found)",
+  "Failed to load resource: the server responded with a status of 404 (Not Found)",
+  "App state check failed: Base44Error: no backend\n    at http://127.0.0.1:42849/assets/index-BLCpkCPf.js:240:12586\n    at async za.request (http://127.0.0.1:42849/assets/index-BLCpkCPf.js:236:2143)\n    ",
+  "Failed to load resource: the server responded with a status of 404 (Not Found)",
+  "Failed to load resource: the server responded with a status of 404 (Not Found)",
+  "Failed to load resource: the server responded with a status of 403 (Forbidden)",
+  "App state check failed: Base44Error: Authentication required\n    at http://127.0.0.1:34677/assets/index-BLCpkCPf.js:240:12586\n    at async za.request (http://127.0.0.1:34677/assets/index-BLCpkCPf.js:2",
+  "Failed to load resource: the server responded with a status of 403 (Forbidden)",
+  "App state check failed: Base44Error: Authentication required\n    at http://127.0.0.1:34677/assets/index-BLCpkCPf.js:240:12586\n    at async za.request (http://127.0.0.1:34677/assets/index-BLCpkCPf.js:2"
+ ],
+ "passed": true,
+ "date": "2026-12-20T05:55:46.279Z"
+}

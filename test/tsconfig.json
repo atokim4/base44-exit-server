@@ -1,0 +1,13 @@
+{
+  "extends": "../tsconfig.json",
+  "compilerOptions": {
+    "noUncheckedIndexedAccess": false
+  },
+  "include": [
+    ".",
+    "../src"
+  ],
+  "exclude": [
+    "fixtures"
+  ]
+}

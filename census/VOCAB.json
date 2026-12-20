@@ -1,0 +1,14 @@
+{
+  "entities": ["entities.list", "entities.filter", "entities.get", "entities.create", "entities.update", "entities.delete",
+    "entities.deleteMany", "entities.bulkCreate", "entities.bulkUpdate", "entities.updateMany", "entities.count",
+    "entities.aggregate", "entities.upsert", "entities.importEntities", "entities.subscribe", "entities.cursorPage",
+    "entities.dynamicName", "entities.User"],
+  "auth": ["auth.me", "auth.updateMe", "auth.loginViaEmailPassword", "auth.register", "auth.verifyOtp", "auth.resendOtp",
+    "auth.logout", "auth.redirectToLogin", "auth.loginWithProvider", "auth.isAuthenticated", "auth.setToken",
+    "auth.resetPasswordRequest", "auth.resetPassword", "auth.changePassword", "auth.inviteUser", "users.inviteUser"],
+  "integrations": ["integrations.Core.InvokeLLM", "integrations.Core.UploadFile", "integrations.Core.SendEmail",
+    "integrations.Core.GenerateImage", "integrations.Core.ExtractDataFromUploadedFile", "integrations.Core.UploadPrivateFile",
+    "integrations.Core.CreateFileSignedUrl", "integrations.Core.other", "integrations.installable", "integrations.custom"],
+  "other": ["functions.invoke", "functions.fetch", "agents", "analytics.track", "appLogs", "connectors", "asServiceRole",
+    "createClientFromRequest", "app.getPublicSettings", "payments", "sso", "mcp", "voice", "browser", "actors", "aiGateway"]
+}

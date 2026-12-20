@@ -1,0 +1,192 @@
+{
+ "sdkVersion": "0.8.67",
+ "generated": "test/parity.test.ts",
+ "rows": [
+  {
+   "surface": "entities.create",
+   "sdkCall": "entities.X.create(data)",
+   "type": "ProbeRecord",
+   "result": "parity"
+  },
+  {
+   "surface": "entities.bulkCreate",
+   "sdkCall": "entities.X.bulkCreate([…])",
+   "type": "ProbeArray",
+   "result": "parity"
+  },
+  {
+   "surface": "entities.get",
+   "sdkCall": "entities.X.get(id)",
+   "type": "ProbeRecord",
+   "result": "parity"
+  },
+  {
+   "surface": "entities.list",
+   "sdkCall": "entities.X.list('-created_date', 10)",
+   "type": "ProbeArray",
+   "result": "parity"
+  },
+  {
+   "surface": "entities.filter",
+   "sdkCall": "entities.X.filter({priority: {$gte: 2}}, 'priority')",
+   "type": "ProbeArray",
+   "result": "parity"
+  },
+  {
+   "surface": "entities.cursorPage",
+   "sdkCall": "entities.X.list({limit: 2, sort})",
+   "type": "ProbePage",
+   "result": "parity"
+  },
+  {
+   "surface": "entities.cursorPage (next)",
+   "sdkCall": "entities.X.list({cursor})",
+   "type": "ProbePage",
+   "result": "parity"
+  },
+  {
+   "surface": "entities.distinct",
+   "sdkCall": "entities.X.filter({}, {distinct: 'status'})",
+   "type": "ProbeDistinctPage",
+   "result": "parity"
+  },
+  {
+   "surface": "entities.update",
+   "sdkCall": "entities.X.update(id, data)",
+   "type": "ProbeRecord",
+   "result": "parity"
+  },
+  {
+   "surface": "entities.bulkUpdate",
+   "sdkCall": "entities.X.bulkUpdate([{id,…}])",
+   "type": "ProbeArray",
+   "result": "parity"
+  },
+  {
+   "surface": "entities.updateMany",
+   "sdkCall": "entities.X.updateMany(q, {$inc})",
+   "type": "SdkUpdateMany",
+   "result": "parity"
+  },
+  {
+   "surface": "entities.upsert",
+   "sdkCall": "entities.X.upsert([…], {key: 'title'})",
+   "type": "ProbeUpsert",
+   "result": "parity"
+  },
+  {
+   "surface": "entities.aggregate",
+   "sdkCall": "entities.X.aggregate({groupBy: 'status', sum: 'priority'})",
+   "type": "SdkAggregate",
+   "result": "parity"
+  },
+  {
+   "surface": "entities.count",
+   "sdkCall": "entities.X.count(q)",
+   "type": "number",
+   "result": "parity"
+  },
+  {
+   "surface": "entities.importEntities",
+   "sdkCall": "entities.X.importEntities(file)",
+   "type": "ProbeImport",
+   "result": "parity"
+  },
+  {
+   "surface": "entities.delete",
+   "sdkCall": "entities.X.delete(id)",
+   "type": "SdkDelete",
+   "result": "parity"
+  },
+  {
+   "surface": "entities.deleteMany",
+   "sdkCall": "entities.X.deleteMany(q)",
+   "type": "SdkDeleteMany",
+   "result": "parity"
+  },
+  {
+   "surface": "auth.me",
+   "sdkCall": "auth.me()",
+   "type": "SdkUser",
+   "result": "parity"
+  },
+  {
+   "surface": "auth.updateMe",
+   "sdkCall": "auth.updateMe(data)",
+   "type": "SdkUser",
+   "result": "parity"
+  },
+  {
+   "surface": "auth.loginViaEmailPassword",
+   "sdkCall": "auth.loginViaEmailPassword(email, pw)",
+   "type": "SdkLogin",
+   "result": "parity"
+  },
+  {
+   "surface": "app.getPublicSettings",
+   "sdkCall": "GET public-settings/by-id (AuthContext)",
+   "type": "SdkPublicSettings",
+   "result": "parity"
+  },
+  {
+   "surface": "integrations.Core.UploadFile",
+   "sdkCall": "integrations.Core.UploadFile({file})",
+   "type": "SdkUploadFile",
+   "result": "parity"
+  },
+  {
+   "surface": "integrations.Core.UploadPrivateFile",
+   "sdkCall": "integrations.Core.UploadPrivateFile({file})",
+   "type": "SdkUploadPrivateFile",
+   "result": "parity"
+  },
+  {
+   "surface": "integrations.Core.CreateFileSignedUrl",
+   "sdkCall": "integrations.Core.CreateFileSignedUrl({file_uri})",
+   "type": "SdkSignedUrl",
+   "result": "parity"
+  },
+  {
+   "surface": "payments",
+   "sdkCall": "payments.listPurchases()",
+   "type": "-",
+   "result": "unsupported",
+   "detail": "HTTP 501"
+  },
+  {
+   "surface": "agents",
+   "sdkCall": "agents.listConversations()",
+   "type": "-",
+   "result": "unsupported",
+   "detail": "HTTP 501"
+  },
+  {
+   "surface": "integrations.Core.ExtractDataFromUploadedFile",
+   "sdkCall": "integrations.Core.ExtractDataFromUploadedFile()",
+   "type": "-",
+   "result": "unsupported",
+   "detail": "HTTP 501"
+  },
+  {
+   "surface": "integrations.installable",
+   "sdkCall": "integrations.Slack.x()",
+   "type": "-",
+   "result": "unsupported",
+   "detail": "HTTP 501"
+  },
+  {
+   "surface": "connectors",
+   "sdkCall": "connectors.getAccessToken()",
+   "type": "-",
+   "result": "unsupported",
+   "detail": "HTTP 501"
+  },
+  {
+   "surface": "entities.subscribe",
+   "sdkCall": "entities.X.subscribe() (socket.io)",
+   "type": "-",
+   "result": "unsupported",
+   "detail": "HTTP 404"
+  }
+ ]
+}

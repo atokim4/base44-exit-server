@@ -1,0 +1,4714 @@
+{
+ "fraasa/base44_enablescotland": {
+  "doctor": {
+   "surfaces_frontend": [
+    "app.getPublicSettings",
+    "auth.loginViaEmailPassword",
+    "auth.loginWithProvider",
+    "auth.logout",
+    "auth.me",
+    "auth.redirectToLogin",
+    "auth.register",
+    "auth.resendOtp",
+    "auth.resetPassword",
+    "auth.resetPasswordRequest",
+    "auth.setToken",
+    "auth.verifyOtp",
+    "entities.bulkCreate",
+    "entities.create",
+    "entities.delete",
+    "entities.deleteMany",
+    "entities.filter",
+    "entities.get",
+    "entities.list",
+    "entities.update",
+    "integrations.Core.UploadFile"
+   ],
+   "surfaces_functions": [],
+   "entity_count": 5,
+   "entities_with_rls": 4,
+   "backend_function_count": 0,
+   "calls": 45
+  },
+  "grep": {
+   "surfaces_frontend": [
+    "app.getPublicSettings",
+    "auth.loginViaEmailPassword",
+    "auth.loginWithProvider",
+    "auth.logout",
+    "auth.me",
+    "auth.redirectToLogin",
+    "auth.register",
+    "auth.resendOtp",
+    "auth.resetPassword",
+    "auth.resetPasswordRequest",
+    "auth.setToken",
+    "auth.verifyOtp",
+    "entities.bulkCreate",
+    "entities.create",
+    "entities.delete",
+    "entities.deleteMany",
+    "entities.filter",
+    "entities.get",
+    "entities.list",
+    "entities.update",
+    "integrations.Core.UploadFile"
+   ],
+   "surfaces_functions": []
+  }
+ },
+ "BrainCodex-e/promptoria-ai": {
+  "doctor": {
+   "surfaces_frontend": [
+    "app.getPublicSettings",
+    "auth.loginViaEmailPassword",
+    "auth.loginWithProvider",
+    "auth.logout",
+    "auth.me",
+    "auth.redirectToLogin",
+    "auth.register",
+    "auth.resendOtp",
+    "auth.resetPassword",
+    "auth.resetPasswordRequest",
+    "auth.setToken",
+    "auth.verifyOtp",
+    "functions.invoke"
+   ],
+   "surfaces_functions": [
+    "asServiceRole",
+    "createClientFromRequest",
+    "integrations.Core.InvokeLLM"
+   ],
+   "entity_count": 4,
+   "entities_with_rls": 0,
+   "backend_function_count": 1,
+   "calls": 19
+  },
+  "grep": {
+   "surfaces_frontend": [
+    "app.getPublicSettings",
+    "auth.isAuthenticated",
+    "auth.loginViaEmailPassword",
+    "auth.loginWithProvider",
+    "auth.logout",
+    "auth.me",
+    "auth.redirectToLogin",
+    "auth.register",
+    "auth.resendOtp",
+    "auth.resetPassword",
+    "auth.resetPasswordRequest",
+    "auth.setToken",
+    "auth.verifyOtp",
+    "functions.invoke"
+   ],
+   "surfaces_functions": [
+    "asServiceRole",
+    "createClientFromRequest",
+    "integrations.Core.InvokeLLM"
+   ]
+  }
+ },
+ "jaythekid-web/playgroundsound": {
+  "doctor": {
+   "surfaces_frontend": [
+    "app.getPublicSettings",
+    "auth.loginViaEmailPassword",
+    "auth.loginWithProvider",
+    "auth.logout",
+    "auth.me",
+    "auth.redirectToLogin",
+    "auth.register",
+    "auth.resendOtp",
+    "auth.resetPassword",
+    "auth.resetPasswordRequest",
+    "auth.setToken",
+    "auth.verifyOtp",
+    "entities.create",
+    "entities.delete",
+    "entities.filter",
+    "entities.list",
+    "entities.update",
+    "integrations.Core.InvokeLLM",
+    "integrations.Core.SendEmail",
+    "integrations.Core.UploadFile"
+   ],
+   "surfaces_functions": [],
+   "entity_count": 8,
+   "entities_with_rls": 7,
+   "backend_function_count": 0,
+   "calls": 82
+  },
+  "grep": {
+   "surfaces_frontend": [
+    "app.getPublicSettings",
+    "auth.isAuthenticated",
+    "auth.loginViaEmailPassword",
+    "auth.loginWithProvider",
+    "auth.logout",
+    "auth.me",
+    "auth.redirectToLogin",
+    "auth.register",
+    "auth.resendOtp",
+    "auth.resetPassword",
+    "auth.resetPasswordRequest",
+    "auth.setToken",
+    "auth.verifyOtp",
+    "entities.create",
+    "entities.delete",
+    "entities.filter",
+    "entities.list",
+    "entities.update",
+    "integrations.Core.InvokeLLM",
+    "integrations.Core.SendEmail",
+    "integrations.Core.UploadFile"
+   ],
+   "surfaces_functions": []
+  }
+ },
+ "seeoiltank/herd-health-hub": {
+  "doctor": {
+   "surfaces_frontend": [
+    "analytics.track",
+    "app.getPublicSettings",
+    "appLogs",
+    "auth.logout",
+    "auth.me",
+    "auth.redirectToLogin",
+    "entities.User",
+    "entities.create",
+    "entities.delete",
+    "entities.filter",
+    "entities.list",
+    "entities.update",
+    "integrations.Core.UploadFile"
+   ],
+   "surfaces_functions": [],
+   "entity_count": 3,
+   "entities_with_rls": 0,
+   "backend_function_count": 0,
+   "calls": 32
+  },
+  "grep": {
+   "surfaces_frontend": [
+    "analytics.track",
+    "app.getPublicSettings",
+    "appLogs",
+    "auth.logout",
+    "auth.me",
+    "auth.redirectToLogin",
+    "entities.User",
+    "entities.create",
+    "entities.delete",
+    "entities.filter",
+    "entities.list",
+    "entities.update",
+    "integrations.Core.UploadFile"
+   ],
+   "surfaces_functions": []
+  }
+ },
+ "rawan28/rebrain": {
+  "doctor": {
+   "surfaces_frontend": [
+    "app.getPublicSettings",
+    "auth.logout",
+    "auth.me",
+    "auth.redirectToLogin",
+    "entities.create",
+    "entities.delete",
+    "entities.deleteMany",
+    "entities.filter",
+    "entities.list",
+    "entities.update"
+   ],
+   "surfaces_functions": [
+    "asServiceRole",
+    "createClientFromRequest",
+    "entities.filter",
+    "entities.update",
+    "integrations.Core.SendEmail"
+   ],
+   "entity_count": 5,
+   "entities_with_rls": 4,
+   "backend_function_count": 1,
+   "calls": 38
+  },
+  "grep": {
+   "surfaces_frontend": [
+    "app.getPublicSettings",
+    "auth.isAuthenticated",
+    "auth.logout",
+    "auth.me",
+    "auth.redirectToLogin",
+    "entities.create",
+    "entities.delete",
+    "entities.deleteMany",
+    "entities.filter",
+    "entities.list",
+    "entities.update"
+   ],
+   "surfaces_functions": [
+    "asServiceRole",
+    "createClientFromRequest",
+    "entities.filter",
+    "entities.update",
+    "integrations.Core.SendEmail"
+   ]
+  }
+ },
+ "hzsecx/lithic-monolith": {
+  "doctor": {
+   "surfaces_frontend": [
+    "app.getPublicSettings",
+    "auth.logout",
+    "auth.me",
+    "auth.redirectToLogin",
+    "entities.create",
+    "entities.delete",
+    "entities.list",
+    "entities.update",
+    "functions.invoke",
+    "integrations.Core.SendEmail"
+   ],
+   "surfaces_functions": [
+    "auth.me",
+    "createClientFromRequest"
+   ],
+   "entity_count": 5,
+   "entities_with_rls": 1,
+   "backend_function_count": 2,
+   "calls": 45
+  },
+  "grep": {
+   "surfaces_frontend": [
+    "app.getPublicSettings",
+    "auth.logout",
+    "auth.me",
+    "auth.redirectToLogin",
+    "entities.create",
+    "entities.delete",
+    "entities.list",
+    "entities.update",
+    "functions.invoke",
+    "integrations.Core.SendEmail"
+   ],
+   "surfaces_functions": [
+    "auth.me",
+    "createClientFromRequest"
+   ]
+  }
+ },
+ "sandoliramonpilot/rsandoli_traning-demo": {
+  "doctor": {
+   "surfaces_frontend": [
+    "app.getPublicSettings",
+    "auth.loginWithProvider",
+    "auth.logout",
+    "auth.me",
+    "auth.redirectToLogin",
+    "auth.register",
+    "auth.resendOtp",
+    "auth.resetPassword",
+    "auth.resetPasswordRequest",
+    "auth.setToken",
+    "auth.verifyOtp",
+    "entities.create",
+    "entities.cursorPage",
+    "entities.delete",
+    "entities.filter",
+    "entities.list",
+    "entities.update",
+    "mcp"
+   ],
+   "surfaces_functions": [
+    "asServiceRole",
+    "auth.me",
+    "auth.resetPasswordRequest",
+    "createClientFromRequest",
+    "entities.User",
+    "entities.create",
+    "entities.filter",
+    "entities.get",
+    "entities.list",
+    "entities.update",
+    "integrations.Core.SendEmail",
+    "users.inviteUser"
+   ],
+   "entity_count": 9,
+   "entities_with_rls": 8,
+   "backend_function_count": 3,
+   "calls": 137
+  },
+  "grep": {
+   "surfaces_frontend": [
+    "agents",
+    "app.getPublicSettings",
+    "auth.isAuthenticated",
+    "auth.loginWithProvider",
+    "auth.logout",
+    "auth.me",
+    "auth.redirectToLogin",
+    "auth.register",
+    "auth.resendOtp",
+    "auth.resetPassword",
+    "auth.resetPasswordRequest",
+    "auth.setToken",
+    "auth.verifyOtp",
+    "entities.create",
+    "entities.delete",
+    "entities.filter",
+    "entities.list",
+    "entities.update",
+    "mcp"
+   ],
+   "surfaces_functions": [
+    "asServiceRole",
+    "auth.me",
+    "auth.resetPasswordRequest",
+    "createClientFromRequest",
+    "entities.User",
+    "entities.create",
+    "entities.filter",
+    "entities.get",
+    "entities.list",
+    "entities.update",
+    "integrations.Core.SendEmail",
+    "users.inviteUser"
+   ]
+  }
+ },
+ "jourdanlabs/yumlist": {
+  "doctor": {
+   "surfaces_frontend": [
+    "app.getPublicSettings",
+    "auth.changePassword",
+    "auth.loginWithProvider",
+    "auth.logout",
+    "auth.me",
+    "auth.redirectToLogin",
+    "auth.register",
+    "auth.resendOtp",
+    "auth.resetPassword",
+    "auth.resetPasswordRequest",
+    "auth.setToken",
+    "auth.updateMe",
+    "auth.verifyOtp",
+    "connectors",
+    "entities.User",
+    "entities.aggregate",
+    "entities.bulkCreate",
+    "entities.create",
+    "entities.cursorPage",
+    "entities.delete",
+    "entities.deleteMany",
+    "entities.filter",
+    "entities.get",
+    "entities.list",
+    "entities.update",
+    "entities.updateMany",
+    "functions.invoke",
+    "integrations.Core.CreateFileSignedUrl",
+    "integrations.Core.UploadFile",
+    "integrations.Core.UploadPrivateFile"
+   ],
+   "surfaces_functions": [
+    "asServiceRole",
+    "auth.me",
+    "connectors",
+    "createClientFromRequest",
+    "entities.User",
+    "entities.bulkCreate",
+    "entities.count",
+    "entities.create",
+    "entities.cursorPage",
+    "entities.delete",
+    "entities.deleteMany",
+    "entities.filter",
+    "entities.get",
+    "entities.list",
+    "entities.update",
+    "integrations.Core.ExtractDataFromUploadedFile",
+    "integrations.Core.InvokeLLM",
+    "integrations.Core.SendEmail"
+   ],
+   "entity_count": 25,
+   "entities_with_rls": 24,
+   "backend_function_count": 36,
+   "calls": 508
+  },
+  "grep": {
+   "surfaces_frontend": [
+    "app.getPublicSettings",
+    "auth.changePassword",
+    "auth.isAuthenticated",
+    "auth.loginWithProvider",
+    "auth.logout",
+    "auth.me",
+    "auth.redirectToLogin",
+    "auth.register",
+    "auth.resendOtp",
+    "auth.resetPassword",
+    "auth.resetPasswordRequest",
+    "auth.setToken",
+    "auth.updateMe",
+    "auth.verifyOtp",
+    "connectors",
+    "entities.User",
+    "entities.aggregate",
+    "entities.bulkCreate",
+    "entities.create",
+    "entities.delete",
+    "entities.deleteMany",
+    "entities.filter",
+    "entities.get",
+    "entities.list",
+    "entities.update",
+    "entities.updateMany",
+    "functions.invoke",
+    "integrations.Core.CreateFileSignedUrl",
+    "integrations.Core.UploadFile",
+    "integrations.Core.UploadPrivateFile"
+   ],
+   "surfaces_functions": [
+    "asServiceRole",
+    "auth.me",
+    "connectors",
+    "createClientFromRequest",
+    "entities.User",
+    "entities.bulkCreate",
+    "entities.count",
+    "entities.create",
+    "entities.delete",
+    "entities.deleteMany",
+    "entities.filter",
+    "entities.get",
+    "entities.list",
+    "entities.update",
+    "integrations.Core.ExtractDataFromUploadedFile",
+    "integrations.Core.InvokeLLM",
+    "integrations.Core.SendEmail"
+   ]
+  }
+ },
+ "tmurphy9000/Stand-Tall-Booking": {
+  "doctor": {
+   "surfaces_frontend": [],
+   "surfaces_functions": [
+    "asServiceRole",
+    "auth.me",
+    "createClientFromRequest",
+    "entities.User",
+    "entities.create",
+    "entities.filter",
+    "entities.get",
+    "entities.list",
+    "entities.update",
+    "functions.invoke",
+    "integrations.Core.SendEmail"
+   ],
+   "entity_count": 15,
+   "entities_with_rls": 0,
+   "backend_function_count": 11,
+   "calls": 60
+  },
+  "grep": {
+   "surfaces_frontend": [
+    "auth.isAuthenticated",
+    "auth.me",
+    "browser",
+    "entities.bulkCreate",
+    "entities.create",
+    "entities.delete",
+    "entities.filter",
+    "entities.list",
+    "entities.update",
+    "functions.invoke"
+   ],
+   "surfaces_functions": [
+    "asServiceRole",
+    "auth.me",
+    "createClientFromRequest",
+    "entities.User",
+    "entities.create",
+    "entities.filter",
+    "entities.get",
+    "entities.list",
+    "entities.update",
+    "functions.invoke",
+    "integrations.Core.SendEmail"
+   ]
+  }
+ },
+ "5vcybbv2hx-debug/bartune": {
+  "doctor": {
+   "surfaces_frontend": [
+    "app.getPublicSettings",
+    "asServiceRole",
+    "auth.loginViaEmailPassword",
+    "auth.loginWithProvider",
+    "auth.logout",
+    "auth.me",
+    "auth.redirectToLogin",
+    "auth.register",
+    "auth.resendOtp",
+    "auth.resetPassword",
+    "auth.resetPasswordRequest",
+    "auth.setToken",
+    "auth.verifyOtp",
+    "entities.bulkCreate",
+    "entities.bulkUpdate",
+    "entities.create",
+    "entities.delete",
+    "entities.deleteMany",
+    "entities.filter",
+    "entities.list",
+    "entities.update",
+    "functions.invoke"
+   ],
+   "surfaces_functions": [
+    "asServiceRole",
+    "auth.me",
+    "createClientFromRequest",
+    "entities.bulkUpdate",
+    "entities.create",
+    "entities.delete",
+    "entities.filter",
+    "entities.get",
+    "entities.list",
+    "entities.update",
+    "functions.invoke",
+    "integrations.Core.InvokeLLM"
+   ],
+   "entity_count": 8,
+   "entities_with_rls": 0,
+   "backend_function_count": 15,
+   "calls": 257
+  },
+  "grep": {
+   "surfaces_frontend": [
+    "app.getPublicSettings",
+    "asServiceRole",
+    "auth.isAuthenticated",
+    "auth.loginViaEmailPassword",
+    "auth.loginWithProvider",
+    "auth.logout",
+    "auth.me",
+    "auth.redirectToLogin",
+    "auth.register",
+    "auth.resendOtp",
+    "auth.resetPassword",
+    "auth.resetPasswordRequest",
+    "auth.setToken",
+    "auth.verifyOtp",
+    "entities.bulkCreate",
+    "entities.bulkUpdate",
+    "entities.create",
+    "entities.delete",
+    "entities.deleteMany",
+    "entities.filter",
+    "entities.list",
+    "entities.update",
+    "functions.invoke"
+   ],
+   "surfaces_functions": [
+    "asServiceRole",
+    "auth.me",
+    "createClientFromRequest",
+    "entities.bulkUpdate",
+    "entities.create",
+    "entities.delete",
+    "entities.filter",
+    "entities.get",
+    "entities.list",
+    "entities.update",
+    "functions.invoke",
+    "integrations.Core.InvokeLLM"
+   ]
+  }
+ },
+ "prevostdylan89-cmd/puzzleworld": {
+  "doctor": {
+   "surfaces_frontend": [
+    "agents",
+    "app.getPublicSettings",
+    "appLogs",
+    "auth.logout",
+    "auth.me",
+    "auth.redirectToLogin",
+    "auth.updateMe",
+    "entities.User",
+    "entities.create",
+    "entities.delete",
+    "entities.filter",
+    "entities.list",
+    "entities.subscribe",
+    "entities.update",
+    "functions.invoke",
+    "integrations.Core.InvokeLLM",
+    "integrations.Core.UploadFile"
+   ],
+   "surfaces_functions": [
+    "asServiceRole",
+    "auth.me",
+    "auth.updateMe",
+    "connectors",
+    "createClientFromRequest",
+    "entities.User",
+    "entities.create",
+    "entities.filter",
+    "entities.list",
+    "entities.update",
+    "integrations.Core.SendEmail"
+   ],
+   "entity_count": 36,
+   "entities_with_rls": 34,
+   "backend_function_count": 35,
+   "calls": 737
+  },
+  "grep": {
+   "surfaces_frontend": [
+    "agents",
+    "app.getPublicSettings",
+    "appLogs",
+    "auth.isAuthenticated",
+    "auth.logout",
+    "auth.me",
+    "auth.redirectToLogin",
+    "auth.updateMe",
+    "entities.User",
+    "entities.create",
+    "entities.delete",
+    "entities.filter",
+    "entities.list",
+    "entities.subscribe",
+    "entities.update",
+    "functions.invoke",
+    "integrations.Core.InvokeLLM",
+    "integrations.Core.UploadFile"
+   ],
+   "surfaces_functions": [
+    "asServiceRole",
+    "auth.me",
+    "auth.updateMe",
+    "connectors",
+    "createClientFromRequest",
+    "entities.User",
+    "entities.create",
+    "entities.filter",
+    "entities.list",
+    "entities.update",
+    "integrations.Core.SendEmail"
+   ]
+  }
+ },
+ "heboah5-tech/zainflow": {
+  "doctor": {
+   "surfaces_frontend": [
+    "app.getPublicSettings",
+    "auth.logout",
+    "auth.me",
+    "auth.redirectToLogin",
+    "entities.create",
+    "entities.delete",
+    "entities.list",
+    "entities.subscribe",
+    "entities.update",
+    "functions.invoke"
+   ],
+   "surfaces_functions": [
+    "asServiceRole",
+    "createClientFromRequest",
+    "entities.create"
+   ],
+   "entity_count": 2,
+   "entities_with_rls": 1,
+   "backend_function_count": 3,
+   "calls": 23
+  },
+  "grep": {
+   "surfaces_frontend": [
+    "app.getPublicSettings",
+    "auth.logout",
+    "auth.me",
+    "auth.redirectToLogin",
+    "entities.create",
+    "entities.delete",
+    "entities.list",
+    "entities.subscribe",
+    "entities.update",
+    "functions.invoke"
+   ],
+   "surfaces_functions": [
+    "asServiceRole",
+    "createClientFromRequest",
+    "entities.create"
+   ]
+  }
+ },
+ "Bilalkan88/key-win-ai-copy": {
+  "doctor": {
+   "surfaces_frontend": [
+    "appLogs",
+    "auth.me",
+    "entities.create",
+    "entities.filter",
+    "entities.list",
+    "entities.update",
+    "functions.invoke",
+    "integrations.Core.InvokeLLM"
+   ],
+   "surfaces_functions": [
+    "asServiceRole",
+    "auth.me",
+    "connectors",
+    "createClientFromRequest",
+    "entities.bulkCreate",
+    "entities.create",
+    "entities.filter",
+    "entities.list",
+    "entities.update"
+   ],
+   "entity_count": 6,
+   "entities_with_rls": 0,
+   "backend_function_count": 9,
+   "calls": 58
+  },
+  "grep": {
+   "surfaces_frontend": [
+    "appLogs",
+    "auth.me",
+    "entities.create",
+    "entities.filter",
+    "entities.list",
+    "entities.update",
+    "functions.invoke",
+    "integrations.Core.InvokeLLM"
+   ],
+   "surfaces_functions": [
+    "asServiceRole",
+    "auth.me",
+    "connectors",
+    "createClientFromRequest",
+    "entities.bulkCreate",
+    "entities.create",
+    "entities.filter",
+    "entities.list",
+    "entities.update"
+   ]
+  }
+ },
+ "elvisburrniku/clientlly-erp": {
+  "doctor": {
+   "surfaces_frontend": [
+    "auth.logout",
+    "auth.me",
+    "auth.redirectToLogin",
+    "entities.User",
+    "entities.create",
+    "entities.delete",
+    "entities.filter",
+    "entities.get",
+    "entities.list",
+    "entities.update",
+    "functions.invoke",
+    "integrations.Core.SendEmail",
+    "integrations.Core.UploadFile"
+   ],
+   "surfaces_functions": [
+    "asServiceRole",
+    "auth.me",
+    "createClientFromRequest",
+    "entities.filter",
+    "entities.get",
+    "entities.list",
+    "entities.update",
+    "functions.invoke",
+    "integrations.Core.SendEmail",
+    "integrations.Core.UploadFile"
+   ],
+   "entity_count": 24,
+   "entities_with_rls": 0,
+   "backend_function_count": 9,
+   "calls": 583
+  },
+  "grep": {
+   "surfaces_frontend": [
+    "auth.isAuthenticated",
+    "auth.logout",
+    "auth.me",
+    "auth.redirectToLogin",
+    "entities.User",
+    "entities.create",
+    "entities.delete",
+    "entities.filter",
+    "entities.get",
+    "entities.list",
+    "entities.update",
+    "functions.invoke",
+    "integrations.Core.SendEmail",
+    "integrations.Core.UploadFile",
+    "payments"
+   ],
+   "surfaces_functions": [
+    "asServiceRole",
+    "auth.me",
+    "createClientFromRequest",
+    "entities.filter",
+    "entities.get",
+    "entities.list",
+    "entities.update",
+    "functions.invoke",
+    "integrations.Core.SendEmail",
+    "integrations.Core.UploadFile"
+   ]
+  }
+ },
+ "efonnegra98/pitchnode-capital-os": {
+  "doctor": {
+   "surfaces_frontend": [
+    "app.getPublicSettings",
+    "appLogs",
+    "auth.loginViaEmailPassword",
+    "auth.logout",
+    "auth.me",
+    "auth.redirectToLogin",
+    "auth.register",
+    "auth.resendOtp",
+    "auth.resetPasswordRequest",
+    "auth.updateMe",
+    "auth.verifyOtp",
+    "entities.bulkCreate",
+    "entities.create",
+    "entities.delete",
+    "entities.filter",
+    "entities.list",
+    "entities.update",
+    "functions.invoke",
+    "integrations.Core.InvokeLLM",
+    "integrations.Core.SendEmail",
+    "integrations.Core.UploadFile"
+   ],
+   "surfaces_functions": [
+    "asServiceRole",
+    "auth.me",
+    "createClientFromRequest",
+    "entities.User",
+    "entities.create",
+    "entities.delete",
+    "entities.filter",
+    "entities.list",
+    "entities.update",
+    "integrations.Core.SendEmail"
+   ],
+   "entity_count": 10,
+   "entities_with_rls": 0,
+   "backend_function_count": 9,
+   "calls": 201
+  },
+  "grep": {
+   "surfaces_frontend": [
+    "app.getPublicSettings",
+    "appLogs",
+    "auth.isAuthenticated",
+    "auth.loginViaEmailPassword",
+    "auth.logout",
+    "auth.me",
+    "auth.redirectToLogin",
+    "auth.register",
+    "auth.resendOtp",
+    "auth.resetPasswordRequest",
+    "auth.updateMe",
+    "auth.verifyOtp",
+    "entities.bulkCreate",
+    "entities.create",
+    "entities.delete",
+    "entities.filter",
+    "entities.list",
+    "entities.update",
+    "functions.invoke",
+    "integrations.Core.InvokeLLM",
+    "integrations.Core.SendEmail",
+    "integrations.Core.UploadFile"
+   ],
+   "surfaces_functions": [
+    "asServiceRole",
+    "auth.me",
+    "createClientFromRequest",
+    "entities.User",
+    "entities.create",
+    "entities.delete",
+    "entities.filter",
+    "entities.list",
+    "entities.update",
+    "integrations.Core.SendEmail"
+   ]
+  }
+ },
+ "bibaboba991james-art/k2222d444l-precision222222211999876": {
+  "doctor": {
+   "surfaces_frontend": [
+    "app.getPublicSettings",
+    "auth.loginViaEmailPassword",
+    "auth.loginWithProvider",
+    "auth.logout",
+    "auth.me",
+    "auth.redirectToLogin",
+    "auth.register",
+    "auth.resendOtp",
+    "auth.resetPassword",
+    "auth.resetPasswordRequest",
+    "auth.setToken",
+    "auth.verifyOtp"
+   ],
+   "surfaces_functions": [
+    "createClientFromRequest"
+   ],
+   "entity_count": 2,
+   "entities_with_rls": 0,
+   "backend_function_count": 1,
+   "calls": 16
+  },
+  "grep": {
+   "surfaces_frontend": [
+    "app.getPublicSettings",
+    "auth.loginViaEmailPassword",
+    "auth.loginWithProvider",
+    "auth.logout",
+    "auth.me",
+    "auth.redirectToLogin",
+    "auth.register",
+    "auth.resendOtp",
+    "auth.resetPassword",
+    "auth.resetPasswordRequest",
+    "auth.setToken",
+    "auth.verifyOtp"
+   ],
+   "surfaces_functions": [
+    "createClientFromRequest"
+   ]
+  }
+ },
+ "paulfinchpediatrics-ux/nightingale": {
+  "doctor": {
+   "surfaces_frontend": [
+    "app.getPublicSettings",
+    "auth.logout",
+    "auth.me",
+    "auth.redirectToLogin",
+    "entities.User",
+    "entities.create",
+    "entities.delete",
+    "entities.filter",
+    "entities.list",
+    "entities.update",
+    "functions.invoke",
+    "integrations.Core.InvokeLLM",
+    "integrations.Core.UploadFile"
+   ],
+   "surfaces_functions": [
+    "asServiceRole",
+    "auth.me",
+    "createClientFromRequest",
+    "entities.User",
+    "entities.delete",
+    "entities.dynamicName",
+    "entities.filter",
+    "entities.update"
+   ],
+   "entity_count": 24,
+   "entities_with_rls": 0,
+   "backend_function_count": 4,
+   "calls": 157
+  },
+  "grep": {
+   "surfaces_frontend": [
+    "app.getPublicSettings",
+    "auth.logout",
+    "auth.me",
+    "auth.redirectToLogin",
+    "entities.User",
+    "entities.create",
+    "entities.delete",
+    "entities.filter",
+    "entities.list",
+    "entities.update",
+    "functions.invoke",
+    "integrations.Core.InvokeLLM",
+    "integrations.Core.UploadFile"
+   ],
+   "surfaces_functions": [
+    "asServiceRole",
+    "auth.me",
+    "createClientFromRequest",
+    "entities.User",
+    "entities.delete",
+    "entities.dynamicName",
+    "entities.filter",
+    "entities.update"
+   ]
+  }
+ },
+ "XTREME-SYSTEMS/xtreme-ai-v2": {
+  "doctor": {
+   "surfaces_frontend": [
+    "agents",
+    "analytics.track",
+    "app.getPublicSettings",
+    "asServiceRole",
+    "auth.loginViaEmailPassword",
+    "auth.loginWithProvider",
+    "auth.logout",
+    "auth.me",
+    "auth.redirectToLogin",
+    "auth.register",
+    "auth.resendOtp",
+    "auth.resetPassword",
+    "auth.resetPasswordRequest",
+    "auth.setToken",
+    "auth.updateMe",
+    "auth.verifyOtp",
+    "connectors",
+    "createClientFromRequest",
+    "entities.User",
+    "entities.bulkCreate",
+    "entities.bulkUpdate",
+    "entities.create",
+    "entities.cursorPage",
+    "entities.delete",
+    "entities.deleteMany",
+    "entities.dynamicName",
+    "entities.filter",
+    "entities.get",
+    "entities.list",
+    "entities.subscribe",
+    "entities.update",
+    "entities.updateMany",
+    "functions.invoke",
+    "integrations.Core.GenerateImage",
+    "integrations.Core.InvokeLLM",
+    "integrations.Core.SendEmail",
+    "integrations.Core.UploadFile",
+    "integrations.Core.other",
+    "users.inviteUser"
+   ],
+   "surfaces_functions": [
+    "asServiceRole",
+    "auth.me",
+    "connectors",
+    "createClientFromRequest",
+    "entities.User",
+    "entities.bulkCreate",
+    "entities.bulkUpdate",
+    "entities.create",
+    "entities.cursorPage",
+    "entities.deleteMany",
+    "entities.dynamicName",
+    "entities.filter",
+    "entities.get",
+    "entities.list",
+    "entities.update",
+    "entities.updateMany",
+    "functions.invoke",
+    "integrations.Core.GenerateImage",
+    "integrations.Core.InvokeLLM",
+    "integrations.Core.SendEmail",
+    "users.inviteUser"
+   ],
+   "entity_count": 111,
+   "entities_with_rls": 45,
+   "backend_function_count": 164,
+   "calls": 2328
+  },
+  "grep": {
+   "surfaces_frontend": [
+    "agents",
+    "analytics.track",
+    "app.getPublicSettings",
+    "asServiceRole",
+    "auth.isAuthenticated",
+    "auth.loginViaEmailPassword",
+    "auth.loginWithProvider",
+    "auth.logout",
+    "auth.me",
+    "auth.redirectToLogin",
+    "auth.register",
+    "auth.resendOtp",
+    "auth.resetPassword",
+    "auth.resetPasswordRequest",
+    "auth.setToken",
+    "auth.updateMe",
+    "auth.verifyOtp",
+    "browser",
+    "connectors",
+    "createClientFromRequest",
+    "entities.User",
+    "entities.bulkCreate",
+    "entities.bulkUpdate",
+    "entities.create",
+    "entities.delete",
+    "entities.deleteMany",
+    "entities.dynamicName",
+    "entities.filter",
+    "entities.get",
+    "entities.list",
+    "entities.subscribe",
+    "entities.update",
+    "entities.updateMany",
+    "functions.invoke",
+    "integrations.Core.GenerateImage",
+    "integrations.Core.InvokeLLM",
+    "integrations.Core.SendEmail",
+    "integrations.Core.UploadFile",
+    "integrations.Core.other",
+    "users.inviteUser"
+   ],
+   "surfaces_functions": [
+    "asServiceRole",
+    "auth.me",
+    "connectors",
+    "createClientFromRequest",
+    "entities.User",
+    "entities.bulkCreate",
+    "entities.bulkUpdate",
+    "entities.create",
+    "entities.deleteMany",
+    "entities.filter",
+    "entities.get",
+    "entities.list",
+    "entities.update",
+    "entities.updateMany",
+    "functions.invoke",
+    "integrations.Core.GenerateImage",
+    "integrations.Core.InvokeLLM",
+    "integrations.Core.SendEmail",
+    "users.inviteUser"
+   ]
+  }
+ },
+ "palle-dev/spedition-leben": {
+  "doctor": {
+   "surfaces_frontend": [
+    "app.getPublicSettings",
+    "auth.loginViaEmailPassword",
+    "auth.loginWithProvider",
+    "auth.logout",
+    "auth.me",
+    "auth.redirectToLogin",
+    "auth.register",
+    "auth.resendOtp",
+    "auth.resetPassword",
+    "auth.resetPasswordRequest",
+    "auth.setToken",
+    "auth.verifyOtp",
+    "functions.invoke"
+   ],
+   "surfaces_functions": [
+    "asServiceRole",
+    "auth.me",
+    "createClientFromRequest",
+    "entities.User",
+    "entities.create",
+    "entities.delete",
+    "entities.deleteMany",
+    "entities.filter",
+    "entities.get",
+    "entities.list",
+    "entities.update",
+    "entities.updateMany",
+    "integrations.Core.CreateFileSignedUrl",
+    "integrations.Core.UploadPrivateFile"
+   ],
+   "entity_count": 4,
+   "entities_with_rls": 3,
+   "backend_function_count": 7,
+   "calls": 120
+  },
+  "grep": {
+   "surfaces_frontend": [
+    "app.getPublicSettings",
+    "asServiceRole",
+    "auth.isAuthenticated",
+    "auth.loginViaEmailPassword",
+    "auth.loginWithProvider",
+    "auth.logout",
+    "auth.me",
+    "auth.redirectToLogin",
+    "auth.register",
+    "auth.resendOtp",
+    "auth.resetPassword",
+    "auth.resetPasswordRequest",
+    "auth.setToken",
+    "auth.verifyOtp",
+    "functions.invoke",
+    "payments",
+    "voice"
+   ],
+   "surfaces_functions": [
+    "asServiceRole",
+    "auth.me",
+    "createClientFromRequest",
+    "entities.User",
+    "entities.delete",
+    "entities.deleteMany",
+    "entities.filter",
+    "entities.list",
+    "integrations.Core.CreateFileSignedUrl",
+    "integrations.Core.UploadPrivateFile"
+   ]
+  }
+ },
+ "leturton1-sketch/t-level-pathfinder-health": {
+  "doctor": {
+   "surfaces_frontend": [
+    "asServiceRole",
+    "auth.loginWithProvider",
+    "auth.logout",
+    "auth.me",
+    "auth.redirectToLogin",
+    "auth.register",
+    "auth.resendOtp",
+    "auth.resetPassword",
+    "auth.resetPasswordRequest",
+    "auth.setToken",
+    "auth.verifyOtp",
+    "entities.create",
+    "entities.delete",
+    "entities.dynamicName",
+    "entities.filter",
+    "entities.get",
+    "entities.list",
+    "entities.update",
+    "functions.invoke",
+    "integrations.Core.CreateFileSignedUrl",
+    "integrations.Core.UploadPrivateFile",
+    "integrations.Core.other"
+   ],
+   "surfaces_functions": [
+    "asServiceRole",
+    "auth.me",
+    "createClientFromRequest",
+    "entities.create",
+    "entities.delete",
+    "entities.dynamicName",
+    "entities.filter",
+    "entities.get",
+    "entities.update",
+    "entities.updateMany",
+    "integrations.Core.InvokeLLM",
+    "integrations.Core.SendEmail"
+   ],
+   "entity_count": 23,
+   "entities_with_rls": 22,
+   "backend_function_count": 8,
+   "calls": 227
+  },
+  "grep": {
+   "surfaces_frontend": [
+    "asServiceRole",
+    "auth.isAuthenticated",
+    "auth.loginWithProvider",
+    "auth.logout",
+    "auth.me",
+    "auth.redirectToLogin",
+    "auth.register",
+    "auth.resendOtp",
+    "auth.resetPassword",
+    "auth.resetPasswordRequest",
+    "auth.setToken",
+    "auth.verifyOtp",
+    "entities.create",
+    "entities.delete",
+    "entities.dynamicName",
+    "entities.filter",
+    "entities.get",
+    "entities.list",
+    "entities.update",
+    "functions.invoke",
+    "integrations.Core.CreateFileSignedUrl",
+    "integrations.Core.UploadPrivateFile",
+    "integrations.Core.other",
+    "voice"
+   ],
+   "surfaces_functions": [
+    "asServiceRole",
+    "auth.me",
+    "createClientFromRequest",
+    "entities.create",
+    "entities.filter",
+    "entities.update",
+    "entities.updateMany",
+    "integrations.Core.InvokeLLM",
+    "integrations.Core.SendEmail"
+   ]
+  }
+ },
+ "certifiedcodeteam/wordle-daily": {
+  "doctor": {
+   "surfaces_frontend": [
+    "analytics.track",
+    "app.getPublicSettings",
+    "appLogs",
+    "asServiceRole",
+    "auth.isAuthenticated",
+    "auth.loginViaEmailPassword",
+    "auth.loginWithProvider",
+    "auth.logout",
+    "auth.me",
+    "auth.redirectToLogin",
+    "auth.register",
+    "auth.resendOtp",
+    "auth.resetPassword",
+    "auth.resetPasswordRequest",
+    "auth.setToken",
+    "auth.verifyOtp",
+    "createClientFromRequest",
+    "entities.User",
+    "entities.bulkCreate",
+    "entities.create",
+    "entities.delete",
+    "entities.filter",
+    "entities.get",
+    "entities.subscribe",
+    "entities.update",
+    "entities.updateMany",
+    "functions.invoke",
+    "integrations.Core.InvokeLLM",
+    "integrations.Core.UploadFile"
+   ],
+   "surfaces_functions": [
+    "asServiceRole",
+    "entities.User",
+    "entities.bulkCreate",
+    "entities.create",
+    "entities.delete",
+    "entities.deleteMany",
+    "entities.dynamicName",
+    "entities.filter",
+    "entities.get",
+    "entities.update"
+   ],
+   "entity_count": 23,
+   "entities_with_rls": 22,
+   "backend_function_count": 10,
+   "calls": 652
+  },
+  "grep": {
+   "surfaces_frontend": [
+    "app.getPublicSettings",
+    "asServiceRole",
+    "auth.isAuthenticated",
+    "auth.loginViaEmailPassword",
+    "auth.loginWithProvider",
+    "auth.logout",
+    "auth.me",
+    "auth.redirectToLogin",
+    "auth.register",
+    "auth.resendOtp",
+    "auth.resetPassword",
+    "auth.resetPasswordRequest",
+    "auth.setToken",
+    "auth.verifyOtp",
+    "createClientFromRequest",
+    "entities.update",
+    "functions.invoke",
+    "integrations.Core.InvokeLLM",
+    "integrations.Core.UploadFile"
+   ],
+   "surfaces_functions": [
+    "asServiceRole",
+    "entities.filter"
+   ]
+  }
+ },
+ "Ame-Acessorios-Pet/shopify-ame": {
+  "doctor": {
+   "surfaces_frontend": [
+    "app.getPublicSettings",
+    "auth.logout",
+    "auth.me",
+    "auth.redirectToLogin",
+    "entities.create",
+    "entities.filter",
+    "entities.list",
+    "entities.update",
+    "integrations.Core.UploadFile"
+   ],
+   "surfaces_functions": [
+    "auth.me",
+    "createClientFromRequest"
+   ],
+   "entity_count": 5,
+   "entities_with_rls": 0,
+   "backend_function_count": 2,
+   "calls": 30
+  },
+  "grep": {
+   "surfaces_frontend": [
+    "app.getPublicSettings",
+    "auth.logout",
+    "auth.me",
+    "auth.redirectToLogin",
+    "entities.create",
+    "entities.filter",
+    "entities.list",
+    "entities.update",
+    "integrations.Core.UploadFile"
+   ],
+   "surfaces_functions": [
+    "auth.me",
+    "createClientFromRequest"
+   ]
+  }
+ },
+ "bubstudios/gridiron-78": {
+  "doctor": {
+   "surfaces_frontend": [
+    "app.getPublicSettings",
+    "auth.loginViaEmailPassword",
+    "auth.loginWithProvider",
+    "auth.logout",
+    "auth.me",
+    "auth.redirectToLogin",
+    "auth.register",
+    "auth.resendOtp",
+    "auth.resetPassword",
+    "auth.resetPasswordRequest",
+    "auth.setToken",
+    "auth.verifyOtp",
+    "entities.bulkCreate",
+    "entities.list"
+   ],
+   "surfaces_functions": [],
+   "entity_count": 5,
+   "entities_with_rls": 0,
+   "backend_function_count": 0,
+   "calls": 17
+  },
+  "grep": {
+   "surfaces_frontend": [
+    "app.getPublicSettings",
+    "auth.loginViaEmailPassword",
+    "auth.loginWithProvider",
+    "auth.logout",
+    "auth.me",
+    "auth.redirectToLogin",
+    "auth.register",
+    "auth.resendOtp",
+    "auth.resetPassword",
+    "auth.resetPasswordRequest",
+    "auth.setToken",
+    "auth.verifyOtp",
+    "entities.bulkCreate",
+    "entities.list"
+   ],
+   "surfaces_functions": []
+  }
+ },
+ "p-Limbo1996/game-vault": {
+  "doctor": {
+   "surfaces_frontend": [
+    "app.getPublicSettings",
+    "auth.loginViaEmailPassword",
+    "auth.loginWithProvider",
+    "auth.logout",
+    "auth.me",
+    "auth.redirectToLogin",
+    "auth.register",
+    "auth.resendOtp",
+    "auth.resetPassword",
+    "auth.resetPasswordRequest",
+    "auth.setToken",
+    "auth.verifyOtp",
+    "entities.get",
+    "entities.list"
+   ],
+   "surfaces_functions": [],
+   "entity_count": 2,
+   "entities_with_rls": 0,
+   "backend_function_count": 0,
+   "calls": 21
+  },
+  "grep": {
+   "surfaces_frontend": [
+    "app.getPublicSettings",
+    "auth.isAuthenticated",
+    "auth.loginViaEmailPassword",
+    "auth.loginWithProvider",
+    "auth.logout",
+    "auth.me",
+    "auth.redirectToLogin",
+    "auth.register",
+    "auth.resendOtp",
+    "auth.resetPassword",
+    "auth.resetPasswordRequest",
+    "auth.setToken",
+    "auth.verifyOtp",
+    "entities.get",
+    "entities.list"
+   ],
+   "surfaces_functions": []
+  }
+ },
+ "Chouksey-Arnav/smartcricai": {
+  "doctor": {
+   "surfaces_frontend": [
+    "app.getPublicSettings",
+    "appLogs",
+    "auth.logout",
+    "auth.me",
+    "auth.redirectToLogin",
+    "entities.create",
+    "entities.delete",
+    "entities.filter",
+    "entities.list",
+    "entities.update",
+    "integrations.Core.InvokeLLM"
+   ],
+   "surfaces_functions": [
+    "asServiceRole",
+    "auth.me",
+    "createClientFromRequest",
+    "entities.create"
+   ],
+   "entity_count": 33,
+   "entities_with_rls": 0,
+   "backend_function_count": 1,
+   "calls": 310
+  },
+  "grep": {
+   "surfaces_frontend": [
+    "app.getPublicSettings",
+    "appLogs",
+    "auth.logout",
+    "auth.me",
+    "auth.redirectToLogin",
+    "entities.create",
+    "entities.delete",
+    "entities.filter",
+    "entities.list",
+    "entities.update",
+    "integrations.Core.InvokeLLM"
+   ],
+   "surfaces_functions": [
+    "asServiceRole",
+    "auth.me",
+    "createClientFromRequest",
+    "entities.create"
+   ]
+  }
+ },
+ "barbaracohenguilhem/studdy": {
+  "doctor": {
+   "surfaces_frontend": [
+    "aiGateway",
+    "analytics.track",
+    "asServiceRole",
+    "auth.loginWithProvider",
+    "auth.logout",
+    "auth.me",
+    "auth.redirectToLogin",
+    "auth.register",
+    "auth.resendOtp",
+    "auth.resetPassword",
+    "auth.resetPasswordRequest",
+    "auth.setToken",
+    "auth.verifyOtp",
+    "createClientFromRequest",
+    "entities.count",
+    "entities.create",
+    "entities.cursorPage",
+    "entities.filter",
+    "entities.get",
+    "entities.subscribe",
+    "entities.update",
+    "integrations.Core.CreateFileSignedUrl",
+    "integrations.Core.InvokeLLM",
+    "integrations.Core.UploadPrivateFile",
+    "mcp",
+    "voice"
+   ],
+   "surfaces_functions": [],
+   "entity_count": 4,
+   "entities_with_rls": 3,
+   "backend_function_count": 0,
+   "calls": 58
+  },
+  "grep": {
+   "surfaces_frontend": [
+    "agents",
+    "aiGateway",
+    "analytics.track",
+    "asServiceRole",
+    "auth.loginWithProvider",
+    "auth.logout",
+    "auth.me",
+    "auth.redirectToLogin",
+    "auth.register",
+    "auth.resendOtp",
+    "auth.resetPassword",
+    "auth.resetPasswordRequest",
+    "auth.setToken",
+    "auth.verifyOtp",
+    "createClientFromRequest",
+    "entities.count",
+    "entities.create",
+    "entities.filter",
+    "entities.get",
+    "entities.subscribe",
+    "entities.update",
+    "integrations.Core.CreateFileSignedUrl",
+    "integrations.Core.InvokeLLM",
+    "integrations.Core.UploadPrivateFile",
+    "mcp",
+    "voice"
+   ],
+   "surfaces_functions": []
+  }
+ },
+ "jackytanwh/hopefordogstraining": {
+  "doctor": {
+   "surfaces_frontend": [
+    "app.getPublicSettings",
+    "appLogs",
+    "auth.loginViaEmailPassword",
+    "auth.loginWithProvider",
+    "auth.logout",
+    "auth.me",
+    "auth.redirectToLogin",
+    "auth.register",
+    "auth.resendOtp",
+    "auth.resetPassword",
+    "auth.resetPasswordRequest",
+    "auth.setToken",
+    "auth.verifyOtp",
+    "entities.create",
+    "entities.delete",
+    "entities.filter",
+    "entities.list",
+    "entities.subscribe",
+    "entities.update",
+    "functions.invoke",
+    "integrations.Core.UploadFile"
+   ],
+   "surfaces_functions": [
+    "agents",
+    "asServiceRole",
+    "auth.me",
+    "createClientFromRequest",
+    "entities.bulkUpdate",
+    "entities.create",
+    "entities.delete",
+    "entities.filter",
+    "entities.get",
+    "entities.list",
+    "entities.update",
+    "functions.invoke",
+    "integrations.Core.SendEmail"
+   ],
+   "entity_count": 8,
+   "entities_with_rls": 8,
+   "backend_function_count": 17,
+   "calls": 208
+  },
+  "grep": {
+   "surfaces_frontend": [
+    "app.getPublicSettings",
+    "appLogs",
+    "auth.isAuthenticated",
+    "auth.loginViaEmailPassword",
+    "auth.loginWithProvider",
+    "auth.logout",
+    "auth.me",
+    "auth.redirectToLogin",
+    "auth.register",
+    "auth.resendOtp",
+    "auth.resetPassword",
+    "auth.resetPasswordRequest",
+    "auth.setToken",
+    "auth.verifyOtp",
+    "entities.create",
+    "entities.delete",
+    "entities.filter",
+    "entities.list",
+    "entities.subscribe",
+    "entities.update",
+    "functions.invoke",
+    "integrations.Core.UploadFile"
+   ],
+   "surfaces_functions": [
+    "agents",
+    "asServiceRole",
+    "auth.me",
+    "createClientFromRequest",
+    "entities.bulkUpdate",
+    "entities.create",
+    "entities.delete",
+    "entities.filter",
+    "entities.get",
+    "entities.list",
+    "entities.update",
+    "functions.invoke",
+    "integrations.Core.SendEmail"
+   ]
+  }
+ },
+ "albertiagency/chelsea-alberti-creative-portfolio": {
+  "doctor": {
+   "surfaces_frontend": [
+    "app.getPublicSettings",
+    "auth.loginViaEmailPassword",
+    "auth.loginWithProvider",
+    "auth.logout",
+    "auth.me",
+    "auth.redirectToLogin",
+    "auth.register",
+    "auth.resendOtp",
+    "auth.resetPassword",
+    "auth.resetPasswordRequest",
+    "auth.setToken",
+    "auth.verifyOtp",
+    "integrations.Core.SendEmail"
+   ],
+   "surfaces_functions": [],
+   "entity_count": 1,
+   "entities_with_rls": 0,
+   "backend_function_count": 0,
+   "calls": 21
+  },
+  "grep": {
+   "surfaces_frontend": [
+    "app.getPublicSettings",
+    "auth.isAuthenticated",
+    "auth.loginViaEmailPassword",
+    "auth.loginWithProvider",
+    "auth.logout",
+    "auth.me",
+    "auth.redirectToLogin",
+    "auth.register",
+    "auth.resendOtp",
+    "auth.resetPassword",
+    "auth.resetPasswordRequest",
+    "auth.setToken",
+    "auth.verifyOtp",
+    "integrations.Core.SendEmail"
+   ],
+   "surfaces_functions": []
+  }
+ },
+ "Afeezee/daily-horizons": {
+  "doctor": {
+   "surfaces_frontend": [
+    "app.getPublicSettings",
+    "appLogs",
+    "auth.logout",
+    "auth.me",
+    "auth.redirectToLogin",
+    "auth.updateMe",
+    "entities.create",
+    "entities.delete",
+    "entities.filter",
+    "entities.list",
+    "entities.update",
+    "integrations.Core.GenerateImage",
+    "integrations.Core.InvokeLLM",
+    "integrations.Core.SendEmail",
+    "integrations.Core.UploadFile"
+   ],
+   "surfaces_functions": [],
+   "entity_count": 2,
+   "entities_with_rls": 1,
+   "backend_function_count": 0,
+   "calls": 92
+  },
+  "grep": {
+   "surfaces_frontend": [
+    "app.getPublicSettings",
+    "appLogs",
+    "auth.isAuthenticated",
+    "auth.logout",
+    "auth.me",
+    "auth.redirectToLogin",
+    "auth.updateMe",
+    "entities.create",
+    "entities.delete",
+    "entities.filter",
+    "entities.list",
+    "entities.update",
+    "integrations.Core.GenerateImage",
+    "integrations.Core.InvokeLLM",
+    "integrations.Core.SendEmail",
+    "integrations.Core.UploadFile"
+   ],
+   "surfaces_functions": []
+  }
+ },
+ "jeancouture-creator/vinted-pro-manager": {
+  "doctor": {
+   "surfaces_frontend": [
+    "agents",
+    "app.getPublicSettings",
+    "appLogs",
+    "asServiceRole",
+    "auth.logout",
+    "auth.me",
+    "auth.redirectToLogin",
+    "auth.updateMe",
+    "entities.User",
+    "entities.create",
+    "entities.delete",
+    "entities.filter",
+    "entities.list",
+    "entities.update",
+    "functions.invoke",
+    "integrations.Core.UploadFile"
+   ],
+   "surfaces_functions": [
+    "asServiceRole",
+    "auth.me",
+    "createClientFromRequest",
+    "entities.User",
+    "entities.create",
+    "entities.filter",
+    "entities.list",
+    "entities.update",
+    "integrations.Core.InvokeLLM"
+   ],
+   "entity_count": 19,
+   "entities_with_rls": 0,
+   "backend_function_count": 11,
+   "calls": 188
+  },
+  "grep": {
+   "surfaces_frontend": [
+    "agents",
+    "app.getPublicSettings",
+    "appLogs",
+    "asServiceRole",
+    "auth.logout",
+    "auth.me",
+    "auth.redirectToLogin",
+    "auth.updateMe",
+    "entities.User",
+    "entities.create",
+    "entities.delete",
+    "entities.filter",
+    "entities.list",
+    "entities.update",
+    "functions.invoke",
+    "integrations.Core.UploadFile"
+   ],
+   "surfaces_functions": [
+    "asServiceRole",
+    "auth.me",
+    "createClientFromRequest",
+    "entities.User",
+    "entities.create",
+    "entities.filter",
+    "entities.list",
+    "entities.update",
+    "integrations.Core.InvokeLLM"
+   ]
+  }
+ },
+ "ajmalsamuel-maker/fts.money-platfrom": {
+  "doctor": {
+   "surfaces_frontend": [
+    "app.getPublicSettings",
+    "appLogs",
+    "asServiceRole",
+    "auth.logout",
+    "auth.me",
+    "auth.redirectToLogin",
+    "entities.bulkCreate",
+    "entities.create",
+    "entities.delete",
+    "entities.dynamicName",
+    "entities.filter",
+    "entities.get",
+    "entities.list",
+    "entities.update",
+    "functions.invoke",
+    "integrations.Core.ExtractDataFromUploadedFile",
+    "integrations.Core.InvokeLLM",
+    "integrations.Core.SendEmail",
+    "integrations.Core.UploadFile"
+   ],
+   "surfaces_functions": [
+    "asServiceRole",
+    "auth.me",
+    "createClientFromRequest",
+    "entities.bulkCreate",
+    "entities.create",
+    "entities.cursorPage",
+    "entities.delete",
+    "entities.dynamicName",
+    "entities.filter",
+    "entities.list",
+    "entities.update",
+    "functions.invoke",
+    "integrations.Core.InvokeLLM",
+    "integrations.Core.SendEmail"
+   ],
+   "entity_count": 237,
+   "entities_with_rls": 0,
+   "backend_function_count": 300,
+   "calls": 2893
+  },
+  "grep": {
+   "surfaces_frontend": [
+    "agents",
+    "app.getPublicSettings",
+    "appLogs",
+    "asServiceRole",
+    "auth.isAuthenticated",
+    "auth.logout",
+    "auth.me",
+    "auth.redirectToLogin",
+    "connectors",
+    "createClientFromRequest",
+    "entities.bulkCreate",
+    "entities.create",
+    "entities.delete",
+    "entities.dynamicName",
+    "entities.filter",
+    "entities.get",
+    "entities.list",
+    "entities.update",
+    "functions.invoke",
+    "integrations.Core.ExtractDataFromUploadedFile",
+    "integrations.Core.InvokeLLM",
+    "integrations.Core.SendEmail",
+    "integrations.Core.UploadFile",
+    "payments"
+   ],
+   "surfaces_functions": [
+    "asServiceRole",
+    "auth.me",
+    "connectors",
+    "createClientFromRequest",
+    "entities.bulkCreate",
+    "entities.create",
+    "entities.delete",
+    "entities.dynamicName",
+    "entities.filter",
+    "entities.list",
+    "entities.update",
+    "functions.invoke",
+    "integrations.Core.InvokeLLM",
+    "integrations.Core.SendEmail"
+   ]
+  }
+ },
+ "guarango/Care-Flow26": {
+  "doctor": {
+   "surfaces_frontend": [
+    "app.getPublicSettings",
+    "auth.logout",
+    "auth.me",
+    "auth.redirectToLogin",
+    "entities.User",
+    "entities.bulkCreate",
+    "entities.create",
+    "entities.delete",
+    "entities.dynamicName",
+    "entities.filter",
+    "entities.list",
+    "entities.update",
+    "integrations.Core.ExtractDataFromUploadedFile",
+    "integrations.Core.InvokeLLM",
+    "integrations.Core.UploadFile",
+    "users.inviteUser"
+   ],
+   "surfaces_functions": [
+    "asServiceRole",
+    "auth.me",
+    "createClientFromRequest",
+    "entities.create",
+    "entities.filter",
+    "entities.update"
+   ],
+   "entity_count": 65,
+   "entities_with_rls": 0,
+   "backend_function_count": 1,
+   "calls": 367
+  },
+  "grep": {
+   "surfaces_frontend": [
+    "app.getPublicSettings",
+    "auth.isAuthenticated",
+    "auth.logout",
+    "auth.me",
+    "auth.redirectToLogin",
+    "entities.User",
+    "entities.bulkCreate",
+    "entities.create",
+    "entities.delete",
+    "entities.dynamicName",
+    "entities.filter",
+    "entities.list",
+    "entities.update",
+    "integrations.Core.ExtractDataFromUploadedFile",
+    "integrations.Core.InvokeLLM",
+    "integrations.Core.UploadFile",
+    "users.inviteUser",
+    "voice"
+   ],
+   "surfaces_functions": [
+    "asServiceRole",
+    "auth.me",
+    "createClientFromRequest",
+    "entities.create",
+    "entities.filter",
+    "entities.update"
+   ]
+  }
+ },
+ "aboodmzfrt-crypto/roast-my-website": {
+  "doctor": {
+   "surfaces_frontend": [
+    "app.getPublicSettings",
+    "auth.loginViaEmailPassword",
+    "auth.loginWithProvider",
+    "auth.logout",
+    "auth.me",
+    "auth.redirectToLogin",
+    "auth.register",
+    "auth.resendOtp",
+    "auth.resetPassword",
+    "auth.resetPasswordRequest",
+    "auth.setToken",
+    "auth.verifyOtp",
+    "entities.create",
+    "entities.delete",
+    "entities.filter",
+    "entities.get",
+    "entities.list",
+    "entities.subscribe",
+    "entities.update",
+    "integrations.Core.InvokeLLM"
+   ],
+   "surfaces_functions": [],
+   "entity_count": 2,
+   "entities_with_rls": 1,
+   "backend_function_count": 0,
+   "calls": 35
+  },
+  "grep": {
+   "surfaces_frontend": [
+    "app.getPublicSettings",
+    "auth.isAuthenticated",
+    "auth.loginViaEmailPassword",
+    "auth.loginWithProvider",
+    "auth.logout",
+    "auth.me",
+    "auth.redirectToLogin",
+    "auth.register",
+    "auth.resendOtp",
+    "auth.resetPassword",
+    "auth.resetPasswordRequest",
+    "auth.setToken",
+    "auth.verifyOtp",
+    "entities.create",
+    "entities.delete",
+    "entities.filter",
+    "entities.get",
+    "entities.list",
+    "entities.subscribe",
+    "entities.update",
+    "integrations.Core.InvokeLLM"
+   ],
+   "surfaces_functions": []
+  }
+ },
+ "vertriebo-com/vertriebo": {
+  "doctor": {
+   "surfaces_frontend": [
+    "analytics.track",
+    "app.getPublicSettings",
+    "auth.isAuthenticated",
+    "auth.logout",
+    "auth.me",
+    "auth.redirectToLogin",
+    "auth.updateMe",
+    "entities.create",
+    "entities.delete",
+    "entities.filter",
+    "entities.list",
+    "entities.update",
+    "functions.invoke",
+    "integrations.Core.ExtractDataFromUploadedFile",
+    "integrations.Core.InvokeLLM",
+    "integrations.Core.UploadFile"
+   ],
+   "surfaces_functions": [
+    "asServiceRole",
+    "auth.me",
+    "createClientFromRequest",
+    "entities.User",
+    "entities.bulkCreate",
+    "entities.create",
+    "entities.delete",
+    "entities.dynamicName",
+    "entities.filter",
+    "entities.list",
+    "entities.update",
+    "functions.invoke",
+    "integrations.Core.InvokeLLM",
+    "integrations.Core.SendEmail"
+   ],
+   "entity_count": 35,
+   "entities_with_rls": 0,
+   "backend_function_count": 131,
+   "calls": 2230
+  },
+  "grep": {
+   "surfaces_frontend": [
+    "analytics.track",
+    "app.getPublicSettings",
+    "auth.isAuthenticated",
+    "auth.logout",
+    "auth.me",
+    "auth.redirectToLogin",
+    "auth.updateMe",
+    "entities.create",
+    "entities.delete",
+    "entities.filter",
+    "entities.list",
+    "entities.update",
+    "functions.invoke",
+    "integrations.Core.ExtractDataFromUploadedFile",
+    "integrations.Core.InvokeLLM",
+    "integrations.Core.UploadFile"
+   ],
+   "surfaces_functions": [
+    "asServiceRole",
+    "auth.me",
+    "createClientFromRequest",
+    "entities.User",
+    "entities.bulkCreate",
+    "entities.create",
+    "entities.delete",
+    "entities.dynamicName",
+    "entities.filter",
+    "entities.list",
+    "entities.update",
+    "functions.invoke",
+    "integrations.Core.InvokeLLM",
+    "integrations.Core.SendEmail"
+   ]
+  }
+ },
+ "norevok/KroneAmmesso": {
+  "doctor": {
+   "surfaces_frontend": [
+    "app.getPublicSettings",
+    "auth.isAuthenticated",
+    "auth.logout",
+    "auth.me",
+    "auth.redirectToLogin",
+    "entities.create",
+    "entities.delete",
+    "entities.filter",
+    "entities.list",
+    "entities.update",
+    "functions.invoke"
+   ],
+   "surfaces_functions": [
+    "asServiceRole",
+    "auth.me",
+    "createClientFromRequest",
+    "entities.create",
+    "entities.filter",
+    "entities.update",
+    "functions.invoke",
+    "integrations.Core.CreateFileSignedUrl",
+    "integrations.Core.SendEmail",
+    "integrations.Core.UploadPrivateFile"
+   ],
+   "entity_count": 21,
+   "entities_with_rls": 0,
+   "backend_function_count": 32,
+   "calls": 390
+  },
+  "grep": {
+   "surfaces_frontend": [
+    "app.getPublicSettings",
+    "auth.isAuthenticated",
+    "auth.logout",
+    "auth.me",
+    "auth.redirectToLogin",
+    "entities.create",
+    "entities.delete",
+    "entities.filter",
+    "entities.list",
+    "entities.update",
+    "functions.invoke"
+   ],
+   "surfaces_functions": [
+    "asServiceRole",
+    "auth.me",
+    "createClientFromRequest",
+    "entities.create",
+    "entities.filter",
+    "entities.update",
+    "functions.invoke",
+    "integrations.Core.CreateFileSignedUrl",
+    "integrations.Core.SendEmail",
+    "integrations.Core.UploadPrivateFile"
+   ]
+  }
+ },
+ "lordsac26-web/mom-go-here": {
+  "doctor": {
+   "surfaces_frontend": [
+    "app.getPublicSettings",
+    "auth.logout",
+    "auth.me",
+    "auth.redirectToLogin",
+    "entities.bulkCreate",
+    "entities.create",
+    "entities.delete",
+    "entities.dynamicName",
+    "entities.filter",
+    "entities.list",
+    "entities.subscribe",
+    "entities.update",
+    "functions.invoke",
+    "integrations.Core.GenerateImage",
+    "integrations.Core.InvokeLLM",
+    "integrations.Core.UploadFile"
+   ],
+   "surfaces_functions": [
+    "asServiceRole",
+    "auth.me",
+    "createClientFromRequest",
+    "entities.User",
+    "entities.bulkUpdate",
+    "entities.create",
+    "entities.delete",
+    "entities.deleteMany",
+    "entities.dynamicName",
+    "entities.filter",
+    "entities.list",
+    "entities.update",
+    "integrations.Core.InvokeLLM",
+    "integrations.Core.SendEmail"
+   ],
+   "entity_count": 24,
+   "entities_with_rls": 23,
+   "backend_function_count": 9,
+   "calls": 284
+  },
+  "grep": {
+   "surfaces_frontend": [
+    "app.getPublicSettings",
+    "auth.isAuthenticated",
+    "auth.logout",
+    "auth.me",
+    "auth.redirectToLogin",
+    "browser",
+    "entities.bulkCreate",
+    "entities.create",
+    "entities.delete",
+    "entities.dynamicName",
+    "entities.filter",
+    "entities.list",
+    "entities.subscribe",
+    "entities.update",
+    "functions.invoke",
+    "integrations.Core.GenerateImage",
+    "integrations.Core.InvokeLLM",
+    "integrations.Core.UploadFile"
+   ],
+   "surfaces_functions": [
+    "asServiceRole",
+    "auth.me",
+    "createClientFromRequest",
+    "entities.User",
+    "entities.bulkUpdate",
+    "entities.create",
+    "entities.delete",
+    "entities.deleteMany",
+    "entities.dynamicName",
+    "entities.filter",
+    "entities.list",
+    "entities.update",
+    "integrations.Core.InvokeLLM",
+    "integrations.Core.SendEmail"
+   ]
+  }
+ },
+ "Shamnath16/H2H-F1-telemetry": {
+  "doctor": {
+   "surfaces_frontend": [
+    "app.getPublicSettings"
+   ],
+   "surfaces_functions": [],
+   "entity_count": 0,
+   "entities_with_rls": 0,
+   "backend_function_count": 0,
+   "calls": 1
+  },
+  "grep": {
+   "surfaces_frontend": [
+    "app.getPublicSettings",
+    "auth.isAuthenticated",
+    "auth.loginViaEmailPassword",
+    "auth.loginWithProvider",
+    "auth.logout",
+    "auth.me",
+    "auth.redirectToLogin",
+    "auth.register",
+    "auth.resendOtp",
+    "auth.resetPassword",
+    "auth.resetPasswordRequest",
+    "auth.setToken",
+    "auth.verifyOtp"
+   ],
+   "surfaces_functions": []
+  }
+ },
+ "WeWatchYourWebsite/base44-invoice-generator": {
+  "doctor": {
+   "surfaces_frontend": [
+    "app.getPublicSettings",
+    "auth.loginViaEmailPassword",
+    "auth.logout",
+    "auth.me",
+    "auth.redirectToLogin",
+    "auth.register",
+    "auth.resendOtp",
+    "auth.resetPassword",
+    "auth.resetPasswordRequest",
+    "auth.setToken",
+    "auth.verifyOtp",
+    "entities.create",
+    "entities.delete",
+    "entities.get",
+    "entities.list",
+    "entities.update",
+    "functions.invoke"
+   ],
+   "surfaces_functions": [
+    "asServiceRole",
+    "auth.me",
+    "createClientFromRequest",
+    "entities.get",
+    "entities.update",
+    "integrations.Core.SendEmail"
+   ],
+   "entity_count": 2,
+   "entities_with_rls": 0,
+   "backend_function_count": 3,
+   "calls": 39
+  },
+  "grep": {
+   "surfaces_frontend": [
+    "app.getPublicSettings",
+    "auth.loginViaEmailPassword",
+    "auth.logout",
+    "auth.me",
+    "auth.redirectToLogin",
+    "auth.register",
+    "auth.resendOtp",
+    "auth.resetPassword",
+    "auth.resetPasswordRequest",
+    "auth.setToken",
+    "auth.verifyOtp",
+    "entities.create",
+    "entities.delete",
+    "entities.get",
+    "entities.list",
+    "entities.update",
+    "functions.invoke"
+   ],
+   "surfaces_functions": [
+    "asServiceRole",
+    "auth.me",
+    "createClientFromRequest",
+    "entities.get",
+    "entities.update",
+    "integrations.Core.SendEmail"
+   ]
+  }
+ },
+ "fluxxdigital123-maker/agency-admin": {
+  "doctor": {
+   "surfaces_frontend": [
+    "app.getPublicSettings",
+    "asServiceRole",
+    "auth.loginViaEmailPassword",
+    "auth.loginWithProvider",
+    "auth.logout",
+    "auth.me",
+    "auth.redirectToLogin",
+    "auth.register",
+    "auth.resendOtp",
+    "auth.resetPassword",
+    "auth.resetPasswordRequest",
+    "auth.setToken",
+    "auth.verifyOtp",
+    "entities.User",
+    "entities.bulkCreate",
+    "entities.create",
+    "entities.delete",
+    "entities.deleteMany",
+    "entities.dynamicName",
+    "entities.filter",
+    "entities.get",
+    "entities.list",
+    "entities.update",
+    "entities.updateMany",
+    "functions.invoke",
+    "integrations.Core.UploadFile",
+    "users.inviteUser"
+   ],
+   "surfaces_functions": [
+    "asServiceRole",
+    "auth.me",
+    "createClientFromRequest",
+    "entities.User",
+    "entities.create",
+    "entities.filter",
+    "entities.get",
+    "entities.list",
+    "entities.update",
+    "integrations.Core.InvokeLLM",
+    "integrations.Core.SendEmail"
+   ],
+   "entity_count": 22,
+   "entities_with_rls": 21,
+   "backend_function_count": 20,
+   "calls": 390
+  },
+  "grep": {
+   "surfaces_frontend": [
+    "app.getPublicSettings",
+    "asServiceRole",
+    "auth.isAuthenticated",
+    "auth.loginViaEmailPassword",
+    "auth.loginWithProvider",
+    "auth.logout",
+    "auth.me",
+    "auth.redirectToLogin",
+    "auth.register",
+    "auth.resendOtp",
+    "auth.resetPassword",
+    "auth.resetPasswordRequest",
+    "auth.setToken",
+    "auth.verifyOtp",
+    "entities.User",
+    "entities.bulkCreate",
+    "entities.create",
+    "entities.delete",
+    "entities.deleteMany",
+    "entities.dynamicName",
+    "entities.filter",
+    "entities.get",
+    "entities.list",
+    "entities.update",
+    "entities.updateMany",
+    "functions.invoke",
+    "integrations.Core.UploadFile",
+    "payments",
+    "users.inviteUser"
+   ],
+   "surfaces_functions": [
+    "asServiceRole",
+    "auth.me",
+    "createClientFromRequest",
+    "entities.User",
+    "entities.create",
+    "entities.filter",
+    "entities.get",
+    "entities.list",
+    "entities.update",
+    "integrations.Core.InvokeLLM",
+    "integrations.Core.SendEmail"
+   ]
+  }
+ },
+ "ipooja0920/Chat2DB": {
+  "doctor": {
+   "surfaces_frontend": [
+    "app.getPublicSettings",
+    "auth.logout",
+    "auth.me",
+    "auth.redirectToLogin",
+    "entities.create",
+    "entities.list",
+    "entities.update",
+    "integrations.Core.InvokeLLM"
+   ],
+   "surfaces_functions": [
+    "asServiceRole",
+    "createClientFromRequest",
+    "entities.update",
+    "integrations.Core.InvokeLLM"
+   ],
+   "entity_count": 3,
+   "entities_with_rls": 0,
+   "backend_function_count": 1,
+   "calls": 29
+  },
+  "grep": {
+   "surfaces_frontend": [
+    "app.getPublicSettings",
+    "auth.logout",
+    "auth.me",
+    "auth.redirectToLogin",
+    "entities.create",
+    "entities.list",
+    "entities.update",
+    "integrations.Core.InvokeLLM"
+   ],
+   "surfaces_functions": [
+    "asServiceRole",
+    "createClientFromRequest",
+    "entities.update",
+    "integrations.Core.InvokeLLM"
+   ]
+  }
+ },
+ "ezekiel1984/mathbits": {
+  "doctor": {
+   "surfaces_frontend": [
+    "app.getPublicSettings",
+    "appLogs",
+    "auth.logout",
+    "auth.me",
+    "auth.redirectToLogin",
+    "entities.create",
+    "entities.filter",
+    "entities.list",
+    "entities.update",
+    "functions.invoke"
+   ],
+   "surfaces_functions": [
+    "auth.me",
+    "createClientFromRequest",
+    "entities.create",
+    "entities.cursorPage",
+    "entities.filter",
+    "entities.list",
+    "entities.update",
+    "integrations.Core.InvokeLLM"
+   ],
+   "entity_count": 9,
+   "entities_with_rls": 0,
+   "backend_function_count": 5,
+   "calls": 85
+  },
+  "grep": {
+   "surfaces_frontend": [
+    "app.getPublicSettings",
+    "appLogs",
+    "auth.logout",
+    "auth.me",
+    "auth.redirectToLogin",
+    "entities.create",
+    "entities.filter",
+    "entities.list",
+    "entities.update",
+    "functions.invoke"
+   ],
+   "surfaces_functions": [
+    "auth.me",
+    "createClientFromRequest",
+    "entities.create",
+    "entities.filter",
+    "entities.list",
+    "entities.update",
+    "integrations.Core.InvokeLLM"
+   ]
+  }
+ },
+ "vincidental/akar": {
+  "doctor": {
+   "surfaces_frontend": [
+    "app.getPublicSettings",
+    "auth.logout",
+    "auth.me",
+    "auth.redirectToLogin",
+    "auth.updateMe",
+    "entities.create",
+    "entities.delete",
+    "entities.filter",
+    "entities.list",
+    "entities.update",
+    "functions.invoke",
+    "integrations.Core.UploadFile"
+   ],
+   "surfaces_functions": [
+    "asServiceRole",
+    "auth.me",
+    "createClientFromRequest",
+    "entities.get",
+    "integrations.Core.SendEmail",
+    "users.inviteUser"
+   ],
+   "entity_count": 4,
+   "entities_with_rls": 0,
+   "backend_function_count": 3,
+   "calls": 40
+  },
+  "grep": {
+   "surfaces_frontend": [
+    "app.getPublicSettings",
+    "auth.isAuthenticated",
+    "auth.logout",
+    "auth.me",
+    "auth.redirectToLogin",
+    "auth.updateMe",
+    "entities.create",
+    "entities.delete",
+    "entities.filter",
+    "entities.list",
+    "entities.update",
+    "functions.invoke",
+    "integrations.Core.UploadFile"
+   ],
+   "surfaces_functions": [
+    "asServiceRole",
+    "auth.me",
+    "createClientFromRequest",
+    "entities.get",
+    "integrations.Core.SendEmail",
+    "users.inviteUser"
+   ]
+  }
+ },
+ "SheppCrafd/zmanim-today": {
+  "doctor": {
+   "surfaces_frontend": [
+    "app.getPublicSettings",
+    "appLogs",
+    "auth.logout",
+    "auth.me",
+    "auth.redirectToLogin",
+    "entities.create",
+    "entities.update",
+    "functions.invoke"
+   ],
+   "surfaces_functions": [
+    "asServiceRole",
+    "auth.me",
+    "createClientFromRequest",
+    "entities.User",
+    "entities.delete",
+    "entities.deleteMany",
+    "entities.list",
+    "entities.update"
+   ],
+   "entity_count": 1,
+   "entities_with_rls": 1,
+   "backend_function_count": 2,
+   "calls": 26
+  },
+  "grep": {
+   "surfaces_frontend": [
+    "app.getPublicSettings",
+    "appLogs",
+    "auth.isAuthenticated",
+    "auth.logout",
+    "auth.me",
+    "auth.redirectToLogin",
+    "entities.create",
+    "entities.update",
+    "functions.invoke"
+   ],
+   "surfaces_functions": [
+    "asServiceRole",
+    "auth.me",
+    "createClientFromRequest",
+    "entities.User",
+    "entities.delete",
+    "entities.deleteMany",
+    "entities.list",
+    "entities.update"
+   ]
+  }
+ },
+ "ileenfan/freelanceflow": {
+  "doctor": {
+   "surfaces_frontend": [
+    "app.getPublicSettings",
+    "auth.logout",
+    "auth.me",
+    "auth.redirectToLogin",
+    "entities.create",
+    "entities.delete",
+    "entities.filter",
+    "entities.list",
+    "entities.update"
+   ],
+   "surfaces_functions": [],
+   "entity_count": 7,
+   "entities_with_rls": 0,
+   "backend_function_count": 0,
+   "calls": 45
+  },
+  "grep": {
+   "surfaces_frontend": [
+    "app.getPublicSettings",
+    "auth.logout",
+    "auth.me",
+    "auth.redirectToLogin",
+    "entities.create",
+    "entities.delete",
+    "entities.filter",
+    "entities.list",
+    "entities.update"
+   ],
+   "surfaces_functions": []
+  }
+ },
+ "asifiqbal251/travelup": {
+  "doctor": {
+   "surfaces_frontend": [
+    "app.getPublicSettings",
+    "auth.loginViaEmailPassword",
+    "auth.loginWithProvider",
+    "auth.logout",
+    "auth.me",
+    "auth.redirectToLogin",
+    "auth.register",
+    "auth.resendOtp",
+    "auth.resetPassword",
+    "auth.resetPasswordRequest",
+    "auth.setToken",
+    "auth.verifyOtp",
+    "entities.create",
+    "entities.delete",
+    "entities.filter",
+    "entities.get",
+    "entities.list",
+    "entities.update",
+    "functions.invoke"
+   ],
+   "surfaces_functions": [
+    "asServiceRole",
+    "auth.me",
+    "createClientFromRequest",
+    "integrations.Core.InvokeLLM"
+   ],
+   "entity_count": 4,
+   "entities_with_rls": 3,
+   "backend_function_count": 1,
+   "calls": 40
+  },
+  "grep": {
+   "surfaces_frontend": [
+    "app.getPublicSettings",
+    "auth.isAuthenticated",
+    "auth.loginViaEmailPassword",
+    "auth.loginWithProvider",
+    "auth.logout",
+    "auth.me",
+    "auth.redirectToLogin",
+    "auth.register",
+    "auth.resendOtp",
+    "auth.resetPassword",
+    "auth.resetPasswordRequest",
+    "auth.setToken",
+    "auth.verifyOtp",
+    "entities.create",
+    "entities.delete",
+    "entities.filter",
+    "entities.get",
+    "entities.list",
+    "entities.update",
+    "functions.invoke"
+   ],
+   "surfaces_functions": [
+    "asServiceRole",
+    "auth.me",
+    "createClientFromRequest",
+    "integrations.Core.InvokeLLM"
+   ]
+  }
+ },
+ "guilhermetkotz-gif/portal-voxx": {
+  "doctor": {
+   "surfaces_frontend": [
+    "app.getPublicSettings",
+    "appLogs",
+    "auth.logout",
+    "auth.me",
+    "auth.redirectToLogin",
+    "auth.updateMe",
+    "entities.User",
+    "entities.create",
+    "entities.delete",
+    "entities.dynamicName",
+    "entities.filter",
+    "entities.get",
+    "entities.list",
+    "entities.subscribe",
+    "entities.update",
+    "entities.updateMany",
+    "functions.invoke",
+    "integrations.Core.InvokeLLM",
+    "integrations.Core.UploadFile",
+    "users.inviteUser"
+   ],
+   "surfaces_functions": [
+    "asServiceRole",
+    "auth.me",
+    "connectors",
+    "createClientFromRequest",
+    "entities.User",
+    "entities.bulkCreate",
+    "entities.bulkUpdate",
+    "entities.create",
+    "entities.delete",
+    "entities.filter",
+    "entities.get",
+    "entities.list",
+    "entities.update",
+    "entities.updateMany",
+    "functions.invoke",
+    "integrations.Core.InvokeLLM",
+    "integrations.Core.UploadFile",
+    "integrations.Core.other"
+   ],
+   "entity_count": 78,
+   "entities_with_rls": 3,
+   "backend_function_count": 72,
+   "calls": 1857
+  },
+  "grep": {
+   "surfaces_frontend": [
+    "app.getPublicSettings",
+    "appLogs",
+    "auth.isAuthenticated",
+    "auth.logout",
+    "auth.me",
+    "auth.redirectToLogin",
+    "auth.updateMe",
+    "entities.User",
+    "entities.create",
+    "entities.delete",
+    "entities.dynamicName",
+    "entities.filter",
+    "entities.get",
+    "entities.list",
+    "entities.subscribe",
+    "entities.update",
+    "entities.updateMany",
+    "functions.invoke",
+    "integrations.Core.InvokeLLM",
+    "integrations.Core.UploadFile",
+    "users.inviteUser"
+   ],
+   "surfaces_functions": [
+    "asServiceRole",
+    "auth.me",
+    "connectors",
+    "createClientFromRequest",
+    "entities.User",
+    "entities.bulkCreate",
+    "entities.bulkUpdate",
+    "entities.create",
+    "entities.delete",
+    "entities.filter",
+    "entities.get",
+    "entities.list",
+    "entities.update",
+    "entities.updateMany",
+    "functions.invoke",
+    "integrations.Core.InvokeLLM",
+    "integrations.Core.UploadFile",
+    "integrations.Core.other"
+   ]
+  }
+ },
+ "sebastiansztangierski/ancestral-scribe": {
+  "doctor": {
+   "surfaces_frontend": [
+    "app.getPublicSettings",
+    "appLogs",
+    "auth.logout",
+    "auth.me",
+    "auth.redirectToLogin"
+   ],
+   "surfaces_functions": [],
+   "entity_count": 1,
+   "entities_with_rls": 0,
+   "backend_function_count": 0,
+   "calls": 7
+  },
+  "grep": {
+   "surfaces_frontend": [
+    "app.getPublicSettings",
+    "appLogs",
+    "auth.logout",
+    "auth.me",
+    "auth.redirectToLogin",
+    "connectors"
+   ],
+   "surfaces_functions": []
+  }
+ },
+ "nanorivera/ecocarga-cr": {
+  "doctor": {
+   "surfaces_frontend": [
+    "app.getPublicSettings",
+    "auth.loginViaEmailPassword",
+    "auth.loginWithProvider",
+    "auth.logout",
+    "auth.me",
+    "auth.redirectToLogin",
+    "auth.register",
+    "auth.resendOtp",
+    "auth.resetPassword",
+    "auth.resetPasswordRequest",
+    "auth.setToken",
+    "auth.verifyOtp"
+   ],
+   "surfaces_functions": [],
+   "entity_count": 1,
+   "entities_with_rls": 0,
+   "backend_function_count": 0,
+   "calls": 15
+  },
+  "grep": {
+   "surfaces_frontend": [
+    "agents",
+    "app.getPublicSettings",
+    "auth.isAuthenticated",
+    "auth.loginViaEmailPassword",
+    "auth.loginWithProvider",
+    "auth.logout",
+    "auth.me",
+    "auth.redirectToLogin",
+    "auth.register",
+    "auth.resendOtp",
+    "auth.resetPassword",
+    "auth.resetPasswordRequest",
+    "auth.setToken",
+    "auth.verifyOtp"
+   ],
+   "surfaces_functions": []
+  }
+ },
+ "CandoraSociety/beacon-hub-admin": {
+  "doctor": {
+   "surfaces_frontend": [
+    "app.getPublicSettings",
+    "auth.logout",
+    "auth.me",
+    "auth.redirectToLogin",
+    "entities.create",
+    "entities.delete",
+    "entities.list",
+    "entities.subscribe",
+    "entities.update",
+    "functions.invoke",
+    "integrations.Core.UploadFile"
+   ],
+   "surfaces_functions": [
+    "asServiceRole",
+    "auth.me",
+    "createClientFromRequest",
+    "entities.bulkCreate",
+    "entities.create",
+    "entities.filter",
+    "entities.list",
+    "entities.update"
+   ],
+   "entity_count": 7,
+   "entities_with_rls": 2,
+   "backend_function_count": 12,
+   "calls": 120
+  },
+  "grep": {
+   "surfaces_frontend": [
+    "app.getPublicSettings",
+    "auth.isAuthenticated",
+    "auth.logout",
+    "auth.me",
+    "auth.redirectToLogin",
+    "entities.create",
+    "entities.delete",
+    "entities.list",
+    "entities.subscribe",
+    "entities.update",
+    "functions.invoke",
+    "integrations.Core.UploadFile"
+   ],
+   "surfaces_functions": [
+    "asServiceRole",
+    "auth.me",
+    "createClientFromRequest",
+    "entities.bulkCreate",
+    "entities.create",
+    "entities.filter",
+    "entities.list",
+    "entities.update"
+   ]
+  }
+ },
+ "Stmweb/taper-payer": {
+  "doctor": {
+   "surfaces_frontend": [
+    "app.getPublicSettings",
+    "appLogs",
+    "auth.logout",
+    "auth.me",
+    "auth.redirectToLogin",
+    "entities.create",
+    "entities.delete",
+    "entities.filter",
+    "entities.list",
+    "entities.update",
+    "functions.invoke",
+    "integrations.Core.InvokeLLM",
+    "integrations.Core.SendEmail",
+    "integrations.Core.UploadFile"
+   ],
+   "surfaces_functions": [
+    "asServiceRole",
+    "auth.me",
+    "auth.updateMe",
+    "createClientFromRequest",
+    "entities.create",
+    "entities.delete",
+    "entities.filter",
+    "entities.get",
+    "entities.list",
+    "entities.update",
+    "functions.invoke",
+    "integrations.Core.GenerateImage",
+    "integrations.Core.SendEmail"
+   ],
+   "entity_count": 9,
+   "entities_with_rls": 0,
+   "backend_function_count": 51,
+   "calls": 258
+  },
+  "grep": {
+   "surfaces_frontend": [
+    "app.getPublicSettings",
+    "appLogs",
+    "auth.logout",
+    "auth.me",
+    "auth.redirectToLogin",
+    "entities.create",
+    "entities.delete",
+    "entities.filter",
+    "entities.list",
+    "entities.update",
+    "functions.invoke",
+    "integrations.Core.InvokeLLM",
+    "integrations.Core.SendEmail",
+    "integrations.Core.UploadFile",
+    "payments"
+   ],
+   "surfaces_functions": [
+    "asServiceRole",
+    "auth.me",
+    "auth.updateMe",
+    "createClientFromRequest",
+    "entities.create",
+    "entities.delete",
+    "entities.filter",
+    "entities.get",
+    "entities.list",
+    "entities.update",
+    "functions.invoke",
+    "integrations.Core.GenerateImage",
+    "integrations.Core.SendEmail"
+   ]
+  }
+ },
+ "Dionesoares/personalnexus": {
+  "doctor": {
+   "surfaces_frontend": [
+    "app.getPublicSettings",
+    "auth.logout",
+    "auth.me",
+    "auth.redirectToLogin",
+    "entities.create",
+    "entities.delete",
+    "entities.filter",
+    "entities.list",
+    "entities.update",
+    "functions.invoke",
+    "integrations.Core.UploadFile"
+   ],
+   "surfaces_functions": [
+    "asServiceRole",
+    "auth.me",
+    "createClientFromRequest",
+    "entities.delete",
+    "entities.filter",
+    "entities.get",
+    "entities.list",
+    "entities.update"
+   ],
+   "entity_count": 18,
+   "entities_with_rls": 0,
+   "backend_function_count": 3,
+   "calls": 123
+  },
+  "grep": {
+   "surfaces_frontend": [
+    "app.getPublicSettings",
+    "auth.isAuthenticated",
+    "auth.logout",
+    "auth.me",
+    "auth.redirectToLogin",
+    "entities.create",
+    "entities.delete",
+    "entities.filter",
+    "entities.list",
+    "entities.update",
+    "functions.invoke",
+    "integrations.Core.UploadFile"
+   ],
+   "surfaces_functions": [
+    "asServiceRole",
+    "auth.me",
+    "createClientFromRequest",
+    "entities.delete",
+    "entities.filter",
+    "entities.get",
+    "entities.list",
+    "entities.update"
+   ]
+  }
+ },
+ "dorisxiao1029/flightG": {
+  "doctor": {
+   "surfaces_frontend": [
+    "app.getPublicSettings",
+    "auth.loginViaEmailPassword",
+    "auth.loginWithProvider",
+    "auth.logout",
+    "auth.me",
+    "auth.register",
+    "auth.resendOtp",
+    "auth.resetPassword",
+    "auth.resetPasswordRequest",
+    "auth.setToken",
+    "auth.verifyOtp",
+    "entities.create",
+    "entities.filter",
+    "entities.get",
+    "entities.list",
+    "entities.subscribe",
+    "entities.update",
+    "integrations.Core.UploadFile"
+   ],
+   "surfaces_functions": [],
+   "entity_count": 3,
+   "entities_with_rls": 0,
+   "backend_function_count": 0,
+   "calls": 27
+  },
+  "grep": {
+   "surfaces_frontend": [
+    "app.getPublicSettings",
+    "auth.loginViaEmailPassword",
+    "auth.loginWithProvider",
+    "auth.logout",
+    "auth.me",
+    "auth.register",
+    "auth.resendOtp",
+    "auth.resetPassword",
+    "auth.resetPasswordRequest",
+    "auth.setToken",
+    "auth.verifyOtp",
+    "entities.create",
+    "entities.filter",
+    "entities.get",
+    "entities.list",
+    "entities.subscribe",
+    "entities.update",
+    "integrations.Core.UploadFile"
+   ],
+   "surfaces_functions": []
+  }
+ },
+ "pallepraneeth07-art/prakashestates": {
+  "doctor": {
+   "surfaces_frontend": [
+    "auth.loginViaEmailPassword",
+    "auth.loginWithProvider",
+    "auth.me",
+    "auth.register",
+    "auth.resendOtp",
+    "auth.resetPassword",
+    "auth.resetPasswordRequest",
+    "auth.setToken",
+    "auth.verifyOtp"
+   ],
+   "surfaces_functions": [],
+   "entity_count": 0,
+   "entities_with_rls": 0,
+   "backend_function_count": 0,
+   "calls": 10
+  },
+  "grep": {
+   "surfaces_frontend": [
+    "app.getPublicSettings",
+    "auth.loginViaEmailPassword",
+    "auth.loginWithProvider",
+    "auth.logout",
+    "auth.me",
+    "auth.redirectToLogin",
+    "auth.register",
+    "auth.resendOtp",
+    "auth.resetPassword",
+    "auth.resetPasswordRequest",
+    "auth.setToken",
+    "auth.verifyOtp"
+   ],
+   "surfaces_functions": []
+  }
+ },
+ "a14728594-cyber/booknudge": {
+  "doctor": {
+   "surfaces_frontend": [
+    "app.getPublicSettings",
+    "appLogs",
+    "auth.isAuthenticated",
+    "auth.logout",
+    "auth.me",
+    "auth.redirectToLogin",
+    "auth.register",
+    "auth.resendOtp",
+    "auth.updateMe",
+    "auth.verifyOtp",
+    "entities.User",
+    "entities.create",
+    "entities.delete",
+    "entities.filter",
+    "entities.get",
+    "entities.list",
+    "entities.update",
+    "functions.invoke",
+    "integrations.Core.InvokeLLM",
+    "integrations.Core.UploadFile"
+   ],
+   "surfaces_functions": [
+    "asServiceRole",
+    "auth.isAuthenticated",
+    "auth.me",
+    "auth.updateMe",
+    "createClientFromRequest",
+    "entities.User",
+    "entities.create",
+    "entities.filter",
+    "entities.get",
+    "entities.list",
+    "entities.update",
+    "functions.invoke"
+   ],
+   "entity_count": 20,
+   "entities_with_rls": 0,
+   "backend_function_count": 20,
+   "calls": 296
+  },
+  "grep": {
+   "surfaces_frontend": [
+    "app.getPublicSettings",
+    "appLogs",
+    "auth.isAuthenticated",
+    "auth.logout",
+    "auth.me",
+    "auth.redirectToLogin",
+    "auth.register",
+    "auth.resendOtp",
+    "auth.updateMe",
+    "auth.verifyOtp",
+    "entities.User",
+    "entities.create",
+    "entities.delete",
+    "entities.filter",
+    "entities.get",
+    "entities.list",
+    "entities.update",
+    "functions.invoke",
+    "integrations.Core.InvokeLLM",
+    "integrations.Core.UploadFile"
+   ],
+   "surfaces_functions": [
+    "asServiceRole",
+    "auth.isAuthenticated",
+    "auth.me",
+    "auth.updateMe",
+    "createClientFromRequest",
+    "entities.User",
+    "entities.create",
+    "entities.filter",
+    "entities.get",
+    "entities.list",
+    "entities.update",
+    "functions.invoke"
+   ]
+  }
+ },
+ "hanchengfeng-beep/clawarena": {
+  "doctor": {
+   "surfaces_frontend": [
+    "app.getPublicSettings",
+    "auth.logout",
+    "auth.me",
+    "auth.redirectToLogin",
+    "entities.filter",
+    "entities.get",
+    "entities.list"
+   ],
+   "surfaces_functions": [
+    "asServiceRole",
+    "auth.me",
+    "createClientFromRequest",
+    "entities.bulkCreate",
+    "entities.create",
+    "entities.delete",
+    "entities.filter",
+    "entities.get",
+    "entities.list",
+    "entities.update",
+    "integrations.Core.InvokeLLM"
+   ],
+   "entity_count": 5,
+   "entities_with_rls": 0,
+   "backend_function_count": 10,
+   "calls": 102
+  },
+  "grep": {
+   "surfaces_frontend": [
+    "app.getPublicSettings",
+    "auth.isAuthenticated",
+    "auth.logout",
+    "auth.me",
+    "auth.redirectToLogin",
+    "entities.filter",
+    "entities.get",
+    "entities.list"
+   ],
+   "surfaces_functions": [
+    "asServiceRole",
+    "auth.me",
+    "createClientFromRequest",
+    "entities.bulkCreate",
+    "entities.create",
+    "entities.delete",
+    "entities.filter",
+    "entities.get",
+    "entities.list",
+    "entities.update",
+    "integrations.Core.InvokeLLM"
+   ]
+  }
+ },
+ "aseckpro82/une-chanson-pour-toi": {
+  "doctor": {
+   "surfaces_frontend": [
+    "agents",
+    "app.getPublicSettings",
+    "appLogs",
+    "asServiceRole",
+    "auth.logout",
+    "auth.me",
+    "auth.redirectToLogin",
+    "entities.create",
+    "entities.delete",
+    "entities.filter",
+    "entities.list",
+    "entities.update",
+    "functions.invoke",
+    "integrations.Core.UploadFile"
+   ],
+   "surfaces_functions": [
+    "asServiceRole",
+    "auth.me",
+    "createClientFromRequest",
+    "entities.create",
+    "entities.filter",
+    "entities.update",
+    "functions.invoke",
+    "integrations.Core.SendEmail",
+    "integrations.Core.UploadFile"
+   ],
+   "entity_count": 6,
+   "entities_with_rls": 0,
+   "backend_function_count": 30,
+   "calls": 250
+  },
+  "grep": {
+   "surfaces_frontend": [
+    "agents",
+    "app.getPublicSettings",
+    "appLogs",
+    "asServiceRole",
+    "auth.isAuthenticated",
+    "auth.logout",
+    "auth.me",
+    "auth.redirectToLogin",
+    "entities.create",
+    "entities.delete",
+    "entities.filter",
+    "entities.list",
+    "entities.update",
+    "functions.invoke",
+    "integrations.Core.UploadFile"
+   ],
+   "surfaces_functions": [
+    "asServiceRole",
+    "auth.me",
+    "createClientFromRequest",
+    "entities.create",
+    "entities.filter",
+    "entities.update",
+    "functions.invoke",
+    "integrations.Core.SendEmail",
+    "integrations.Core.UploadFile"
+   ]
+  }
+ },
+ "Anais-mouelhi/juridik": {
+  "doctor": {
+   "surfaces_frontend": [
+    "app.getPublicSettings",
+    "auth.logout",
+    "auth.me",
+    "auth.redirectToLogin",
+    "entities.create",
+    "entities.delete",
+    "entities.filter",
+    "entities.list",
+    "entities.update",
+    "integrations.Core.InvokeLLM"
+   ],
+   "surfaces_functions": [],
+   "entity_count": 5,
+   "entities_with_rls": 0,
+   "backend_function_count": 0,
+   "calls": 41
+  },
+  "grep": {
+   "surfaces_frontend": [
+    "app.getPublicSettings",
+    "auth.logout",
+    "auth.me",
+    "auth.redirectToLogin",
+    "entities.create",
+    "entities.delete",
+    "entities.filter",
+    "entities.list",
+    "entities.update",
+    "integrations.Core.InvokeLLM"
+   ],
+   "surfaces_functions": []
+  }
+ },
+ "Ashishvemisetty/payping": {
+  "doctor": {
+   "surfaces_frontend": [
+    "app.getPublicSettings",
+    "appLogs",
+    "auth.logout",
+    "auth.me",
+    "auth.redirectToLogin",
+    "entities.create",
+    "entities.delete",
+    "entities.filter",
+    "entities.update",
+    "integrations.Core.ExtractDataFromUploadedFile",
+    "integrations.Core.InvokeLLM",
+    "integrations.Core.UploadFile"
+   ],
+   "surfaces_functions": [],
+   "entity_count": 1,
+   "entities_with_rls": 1,
+   "backend_function_count": 0,
+   "calls": 19
+  },
+  "grep": {
+   "surfaces_frontend": [
+    "app.getPublicSettings",
+    "appLogs",
+    "auth.logout",
+    "auth.me",
+    "auth.redirectToLogin",
+    "entities.create",
+    "entities.delete",
+    "entities.filter",
+    "entities.update",
+    "integrations.Core.ExtractDataFromUploadedFile",
+    "integrations.Core.InvokeLLM",
+    "integrations.Core.UploadFile"
+   ],
+   "surfaces_functions": []
+  }
+ },
+ "ionykeni/glowop": {
+  "doctor": {
+   "surfaces_frontend": [
+    "agents",
+    "app.getPublicSettings",
+    "asServiceRole",
+    "auth.loginViaEmailPassword",
+    "auth.loginWithProvider",
+    "auth.logout",
+    "auth.me",
+    "auth.redirectToLogin",
+    "auth.register",
+    "auth.resendOtp",
+    "auth.resetPassword",
+    "auth.resetPasswordRequest",
+    "auth.setToken",
+    "auth.verifyOtp",
+    "connectors",
+    "entities.bulkCreate",
+    "entities.count",
+    "entities.create",
+    "entities.cursorPage",
+    "entities.delete",
+    "entities.filter",
+    "entities.get",
+    "entities.list",
+    "entities.subscribe",
+    "entities.update",
+    "entities.updateMany",
+    "functions.invoke",
+    "integrations.Core.SendEmail",
+    "integrations.Core.UploadFile",
+    "integrations.Core.UploadPrivateFile"
+   ],
+   "surfaces_functions": [
+    "asServiceRole",
+    "auth.isAuthenticated",
+    "auth.me",
+    "connectors",
+    "createClientFromRequest",
+    "entities.bulkCreate",
+    "entities.bulkUpdate",
+    "entities.count",
+    "entities.create",
+    "entities.cursorPage",
+    "entities.delete",
+    "entities.deleteMany",
+    "entities.dynamicName",
+    "entities.filter",
+    "entities.get",
+    "entities.list",
+    "entities.update",
+    "entities.updateMany",
+    "functions.invoke",
+    "integrations.Core.CreateFileSignedUrl",
+    "integrations.Core.InvokeLLM",
+    "integrations.Core.SendEmail",
+    "integrations.Core.UploadPrivateFile"
+   ],
+   "entity_count": 70,
+   "entities_with_rls": 32,
+   "backend_function_count": 118,
+   "calls": 2496
+  },
+  "grep": {
+   "surfaces_frontend": [
+    "agents",
+    "app.getPublicSettings",
+    "asServiceRole",
+    "auth.isAuthenticated",
+    "auth.loginViaEmailPassword",
+    "auth.loginWithProvider",
+    "auth.logout",
+    "auth.me",
+    "auth.redirectToLogin",
+    "auth.register",
+    "auth.resendOtp",
+    "auth.resetPassword",
+    "auth.resetPasswordRequest",
+    "auth.setToken",
+    "auth.verifyOtp",
+    "connectors",
+    "entities.bulkCreate",
+    "entities.count",
+    "entities.create",
+    "entities.delete",
+    "entities.filter",
+    "entities.get",
+    "entities.list",
+    "entities.subscribe",
+    "entities.update",
+    "entities.updateMany",
+    "functions.invoke",
+    "integrations.Core.SendEmail",
+    "integrations.Core.UploadFile",
+    "integrations.Core.UploadPrivateFile"
+   ],
+   "surfaces_functions": [
+    "asServiceRole",
+    "auth.isAuthenticated",
+    "auth.me",
+    "connectors",
+    "createClientFromRequest",
+    "entities.bulkCreate",
+    "entities.bulkUpdate",
+    "entities.count",
+    "entities.create",
+    "entities.delete",
+    "entities.deleteMany",
+    "entities.dynamicName",
+    "entities.filter",
+    "entities.get",
+    "entities.list",
+    "entities.update",
+    "entities.updateMany",
+    "functions.invoke",
+    "integrations.Core.CreateFileSignedUrl",
+    "integrations.Core.InvokeLLM",
+    "integrations.Core.SendEmail",
+    "integrations.Core.UploadPrivateFile"
+   ]
+  }
+ },
+ "zoyashahid2492-cloud/gitsync-pro-copy": {
+  "doctor": {
+   "surfaces_frontend": [
+    "app.getPublicSettings",
+    "auth.loginViaEmailPassword",
+    "auth.loginWithProvider",
+    "auth.logout",
+    "auth.me",
+    "auth.redirectToLogin",
+    "auth.register",
+    "auth.resendOtp",
+    "auth.resetPassword",
+    "auth.resetPasswordRequest",
+    "auth.setToken",
+    "auth.verifyOtp",
+    "entities.bulkCreate",
+    "entities.delete",
+    "entities.list",
+    "functions.invoke",
+    "integrations.Core.InvokeLLM"
+   ],
+   "surfaces_functions": [
+    "asServiceRole",
+    "auth.me",
+    "connectors",
+    "createClientFromRequest"
+   ],
+   "entity_count": 2,
+   "entities_with_rls": 0,
+   "backend_function_count": 2,
+   "calls": 35
+  },
+  "grep": {
+   "surfaces_frontend": [
+    "app.getPublicSettings",
+    "auth.isAuthenticated",
+    "auth.loginViaEmailPassword",
+    "auth.loginWithProvider",
+    "auth.logout",
+    "auth.me",
+    "auth.redirectToLogin",
+    "auth.register",
+    "auth.resendOtp",
+    "auth.resetPassword",
+    "auth.resetPasswordRequest",
+    "auth.setToken",
+    "auth.verifyOtp",
+    "entities.bulkCreate",
+    "entities.delete",
+    "entities.list",
+    "functions.invoke",
+    "integrations.Core.InvokeLLM"
+   ],
+   "surfaces_functions": [
+    "asServiceRole",
+    "auth.me",
+    "connectors",
+    "createClientFromRequest"
+   ]
+  }
+ },
+ "Todd6590/erisa-pilot": {
+  "doctor": {
+   "surfaces_frontend": [
+    "app.getPublicSettings",
+    "auth.loginViaEmailPassword",
+    "auth.loginWithProvider",
+    "auth.logout",
+    "auth.me",
+    "auth.redirectToLogin",
+    "auth.register",
+    "auth.resendOtp",
+    "auth.resetPassword",
+    "auth.resetPasswordRequest",
+    "auth.setToken",
+    "auth.updateMe",
+    "auth.verifyOtp",
+    "entities.bulkCreate",
+    "entities.create",
+    "entities.delete",
+    "entities.filter",
+    "entities.list",
+    "entities.update",
+    "functions.invoke",
+    "integrations.Core.UploadFile"
+   ],
+   "surfaces_functions": [
+    "asServiceRole",
+    "auth.me",
+    "createClientFromRequest",
+    "entities.User",
+    "entities.create",
+    "entities.filter",
+    "entities.get",
+    "entities.list",
+    "entities.update",
+    "integrations.Core.InvokeLLM",
+    "integrations.Core.SendEmail"
+   ],
+   "entity_count": 6,
+   "entities_with_rls": 5,
+   "backend_function_count": 3,
+   "calls": 90
+  },
+  "grep": {
+   "surfaces_frontend": [
+    "app.getPublicSettings",
+    "auth.isAuthenticated",
+    "auth.loginViaEmailPassword",
+    "auth.loginWithProvider",
+    "auth.logout",
+    "auth.me",
+    "auth.redirectToLogin",
+    "auth.register",
+    "auth.resendOtp",
+    "auth.resetPassword",
+    "auth.resetPasswordRequest",
+    "auth.setToken",
+    "auth.updateMe",
+    "auth.verifyOtp",
+    "entities.bulkCreate",
+    "entities.create",
+    "entities.delete",
+    "entities.filter",
+    "entities.list",
+    "entities.update",
+    "functions.invoke",
+    "integrations.Core.UploadFile"
+   ],
+   "surfaces_functions": [
+    "asServiceRole",
+    "auth.me",
+    "createClientFromRequest",
+    "entities.User",
+    "entities.create",
+    "entities.filter",
+    "entities.get",
+    "entities.list",
+    "entities.update",
+    "integrations.Core.InvokeLLM",
+    "integrations.Core.SendEmail"
+   ]
+  }
+ },
+ "plusanalytic/flowdemand": {
+  "doctor": {
+   "surfaces_frontend": [
+    "app.getPublicSettings",
+    "auth.loginViaEmailPassword",
+    "auth.loginWithProvider",
+    "auth.logout",
+    "auth.me",
+    "auth.redirectToLogin",
+    "auth.register",
+    "auth.resendOtp",
+    "auth.resetPassword",
+    "auth.resetPasswordRequest",
+    "auth.setToken",
+    "auth.verifyOtp",
+    "entities.User",
+    "entities.create",
+    "entities.delete",
+    "entities.list",
+    "entities.update"
+   ],
+   "surfaces_functions": [],
+   "entity_count": 4,
+   "entities_with_rls": 0,
+   "backend_function_count": 0,
+   "calls": 45
+  },
+  "grep": {
+   "surfaces_frontend": [
+    "app.getPublicSettings",
+    "auth.isAuthenticated",
+    "auth.loginViaEmailPassword",
+    "auth.loginWithProvider",
+    "auth.logout",
+    "auth.me",
+    "auth.redirectToLogin",
+    "auth.register",
+    "auth.resendOtp",
+    "auth.resetPassword",
+    "auth.resetPasswordRequest",
+    "auth.setToken",
+    "auth.verifyOtp",
+    "entities.User",
+    "entities.create",
+    "entities.delete",
+    "entities.list",
+    "entities.update"
+   ],
+   "surfaces_functions": []
+  }
+ },
+ "BarNeyBlaster/FrankPlayoffs": {
+  "doctor": {
+   "surfaces_frontend": [
+    "auth.isAuthenticated",
+    "auth.loginViaEmailPassword",
+    "auth.loginWithProvider",
+    "auth.logout",
+    "auth.me",
+    "auth.redirectToLogin",
+    "auth.register",
+    "auth.resendOtp",
+    "auth.resetPassword",
+    "auth.resetPasswordRequest",
+    "auth.setToken",
+    "auth.verifyOtp",
+    "entities.create",
+    "entities.delete",
+    "entities.list",
+    "entities.update"
+   ],
+   "surfaces_functions": [],
+   "entity_count": 2,
+   "entities_with_rls": 2,
+   "backend_function_count": 0,
+   "calls": 23
+  },
+  "grep": {
+   "surfaces_frontend": [
+    "auth.isAuthenticated",
+    "auth.loginViaEmailPassword",
+    "auth.loginWithProvider",
+    "auth.logout",
+    "auth.me",
+    "auth.redirectToLogin",
+    "auth.register",
+    "auth.resendOtp",
+    "auth.resetPassword",
+    "auth.resetPasswordRequest",
+    "auth.setToken",
+    "auth.verifyOtp",
+    "entities.create",
+    "entities.delete",
+    "entities.list",
+    "entities.update"
+   ],
+   "surfaces_functions": []
+  }
+ },
+ "CandoraSociety/candora-ledger": {
+  "doctor": {
+   "surfaces_frontend": [
+    "app.getPublicSettings",
+    "auth.logout",
+    "auth.me",
+    "auth.redirectToLogin",
+    "entities.bulkCreate",
+    "entities.create",
+    "entities.delete",
+    "entities.filter",
+    "entities.list",
+    "entities.update",
+    "integrations.Core.ExtractDataFromUploadedFile",
+    "integrations.Core.UploadFile"
+   ],
+   "surfaces_functions": [],
+   "entity_count": 4,
+   "entities_with_rls": 0,
+   "backend_function_count": 1,
+   "calls": 63
+  },
+  "grep": {
+   "surfaces_frontend": [
+    "app.getPublicSettings",
+    "auth.logout",
+    "auth.me",
+    "auth.redirectToLogin",
+    "entities.bulkCreate",
+    "entities.create",
+    "entities.delete",
+    "entities.filter",
+    "entities.list",
+    "entities.update",
+    "integrations.Core.ExtractDataFromUploadedFile",
+    "integrations.Core.UploadFile"
+   ],
+   "surfaces_functions": []
+  }
+ },
+ "Jmcbride8/DasKapitalist": {
+  "doctor": {
+   "surfaces_frontend": [
+    "app.getPublicSettings",
+    "appLogs",
+    "auth.logout",
+    "auth.me",
+    "auth.redirectToLogin",
+    "auth.updateMe",
+    "entities.bulkCreate",
+    "entities.create",
+    "entities.delete",
+    "entities.filter",
+    "entities.list",
+    "entities.update",
+    "integrations.Core.InvokeLLM",
+    "integrations.Core.UploadFile"
+   ],
+   "surfaces_functions": [],
+   "entity_count": 2,
+   "entities_with_rls": 0,
+   "backend_function_count": 0,
+   "calls": 42
+  },
+  "grep": {
+   "surfaces_frontend": [
+    "app.getPublicSettings",
+    "appLogs",
+    "auth.logout",
+    "auth.me",
+    "auth.redirectToLogin",
+    "auth.updateMe",
+    "entities.bulkCreate",
+    "entities.create",
+    "entities.delete",
+    "entities.filter",
+    "entities.list",
+    "entities.update",
+    "integrations.Core.InvokeLLM",
+    "integrations.Core.UploadFile"
+   ],
+   "surfaces_functions": []
+  }
+ },
+ "Aditi3812/Dhrupad-Music-Club": {
+  "doctor": {
+   "surfaces_frontend": [
+    "app.getPublicSettings"
+   ],
+   "surfaces_functions": [],
+   "entity_count": 0,
+   "entities_with_rls": 0,
+   "backend_function_count": 0,
+   "calls": 1
+  },
+  "grep": {
+   "surfaces_frontend": [
+    "app.getPublicSettings",
+    "auth.logout",
+    "auth.me",
+    "auth.redirectToLogin",
+    "auth.updateMe",
+    "entities.User",
+    "entities.create",
+    "entities.delete",
+    "entities.filter",
+    "entities.list",
+    "entities.subscribe",
+    "entities.update",
+    "integrations.Core.UploadFile"
+   ],
+   "surfaces_functions": []
+  }
+ },
+ "maya5768/testhub-copy": {
+  "doctor": {
+   "surfaces_frontend": [
+    "app.getPublicSettings",
+    "appLogs",
+    "auth.logout",
+    "auth.me",
+    "auth.redirectToLogin",
+    "integrations.Core.UploadFile"
+   ],
+   "surfaces_functions": [],
+   "entity_count": 7,
+   "entities_with_rls": 0,
+   "backend_function_count": 0,
+   "calls": 24
+  },
+  "grep": {
+   "surfaces_frontend": [
+    "app.getPublicSettings",
+    "appLogs",
+    "auth.logout",
+    "auth.me",
+    "auth.redirectToLogin"
+   ],
+   "surfaces_functions": []
+  }
+ },
+ "benamaryannispro-max/ia-pronos-foot": {
+  "doctor": {
+   "surfaces_frontend": [
+    "app.getPublicSettings",
+    "appLogs",
+    "auth.logout",
+    "auth.me",
+    "auth.redirectToLogin",
+    "entities.User",
+    "entities.create",
+    "entities.delete",
+    "entities.filter",
+    "entities.list",
+    "entities.subscribe",
+    "entities.update",
+    "functions.invoke",
+    "integrations.Core.InvokeLLM"
+   ],
+   "surfaces_functions": [
+    "asServiceRole",
+    "auth.me",
+    "createClientFromRequest",
+    "entities.bulkCreate",
+    "entities.create",
+    "entities.filter",
+    "entities.get",
+    "entities.list",
+    "entities.update",
+    "functions.invoke"
+   ],
+   "entity_count": 8,
+   "entities_with_rls": 0,
+   "backend_function_count": 8,
+   "calls": 101
+  },
+  "grep": {
+   "surfaces_frontend": [
+    "app.getPublicSettings",
+    "appLogs",
+    "auth.isAuthenticated",
+    "auth.logout",
+    "auth.me",
+    "auth.redirectToLogin",
+    "entities.User",
+    "entities.create",
+    "entities.delete",
+    "entities.filter",
+    "entities.list",
+    "entities.subscribe",
+    "entities.update",
+    "functions.invoke",
+    "integrations.Core.InvokeLLM"
+   ],
+   "surfaces_functions": [
+    "asServiceRole",
+    "auth.me",
+    "createClientFromRequest",
+    "entities.bulkCreate",
+    "entities.create",
+    "entities.filter",
+    "entities.get",
+    "entities.list",
+    "entities.update",
+    "functions.invoke"
+   ]
+  }
+ },
+ "Techiee78/scrims.ff": {
+  "doctor": {
+   "surfaces_frontend": [
+    "auth.loginWithProvider",
+    "auth.setToken",
+    "mcp"
+   ],
+   "surfaces_functions": [],
+   "entity_count": 1,
+   "entities_with_rls": 0,
+   "backend_function_count": 0,
+   "calls": 7
+  },
+  "grep": {
+   "surfaces_frontend": [
+    "agents",
+    "auth.isAuthenticated",
+    "auth.loginWithProvider",
+    "auth.setToken",
+    "functions.invoke",
+    "mcp"
+   ],
+   "surfaces_functions": []
+  }
+ },
+ "cybernetinfoseg/NOC_Monitor": {
+  "doctor": {
+   "surfaces_frontend": [
+    "app.getPublicSettings",
+    "appLogs",
+    "auth.logout",
+    "auth.me",
+    "auth.redirectToLogin",
+    "auth.updateMe",
+    "entities.User",
+    "entities.bulkCreate",
+    "entities.create",
+    "entities.delete",
+    "entities.filter",
+    "entities.get",
+    "entities.list",
+    "entities.update",
+    "functions.invoke",
+    "integrations.Core.SendEmail",
+    "integrations.Core.UploadFile",
+    "users.inviteUser"
+   ],
+   "surfaces_functions": [
+    "asServiceRole",
+    "auth.isAuthenticated",
+    "auth.me",
+    "createClientFromRequest",
+    "entities.User",
+    "entities.create",
+    "entities.delete",
+    "entities.filter",
+    "entities.get",
+    "entities.list",
+    "entities.update",
+    "functions.invoke",
+    "integrations.Core.SendEmail"
+   ],
+   "entity_count": 49,
+   "entities_with_rls": 3,
+   "backend_function_count": 40,
+   "calls": 1003
+  },
+  "grep": {
+   "surfaces_frontend": [
+    "app.getPublicSettings",
+    "appLogs",
+    "auth.logout",
+    "auth.me",
+    "auth.redirectToLogin",
+    "auth.updateMe",
+    "entities.User",
+    "entities.bulkCreate",
+    "entities.create",
+    "entities.delete",
+    "entities.filter",
+    "entities.get",
+    "entities.list",
+    "entities.update",
+    "functions.invoke",
+    "integrations.Core.SendEmail",
+    "integrations.Core.UploadFile",
+    "users.inviteUser"
+   ],
+   "surfaces_functions": [
+    "asServiceRole",
+    "auth.isAuthenticated",
+    "auth.me",
+    "createClientFromRequest",
+    "entities.User",
+    "entities.create",
+    "entities.delete",
+    "entities.filter",
+    "entities.get",
+    "entities.list",
+    "entities.update",
+    "functions.invoke",
+    "integrations.Core.SendEmail"
+   ]
+  }
+ },
+ "wscott2k26/linguaquest-app": {
+  "doctor": {
+   "surfaces_frontend": [
+    "app.getPublicSettings",
+    "auth.isAuthenticated",
+    "auth.loginViaEmailPassword",
+    "auth.loginWithProvider",
+    "auth.logout",
+    "auth.me",
+    "auth.redirectToLogin",
+    "auth.register",
+    "auth.resendOtp",
+    "auth.resetPassword",
+    "auth.resetPasswordRequest",
+    "auth.setToken",
+    "auth.updateMe",
+    "auth.verifyOtp",
+    "connectors",
+    "entities.User",
+    "entities.bulkCreate",
+    "entities.create",
+    "entities.filter",
+    "entities.get",
+    "entities.list",
+    "entities.update",
+    "functions.invoke",
+    "integrations.Core.InvokeLLM",
+    "integrations.Core.UploadFile",
+    "integrations.Core.other"
+   ],
+   "surfaces_functions": [
+    "asServiceRole",
+    "auth.me",
+    "connectors",
+    "createClientFromRequest",
+    "entities.User",
+    "entities.create",
+    "entities.deleteMany",
+    "entities.filter",
+    "entities.update"
+   ],
+   "entity_count": 11,
+   "entities_with_rls": 0,
+   "backend_function_count": 6,
+   "calls": 122
+  },
+  "grep": {
+   "surfaces_frontend": [
+    "app.getPublicSettings",
+    "auth.isAuthenticated",
+    "auth.loginViaEmailPassword",
+    "auth.loginWithProvider",
+    "auth.logout",
+    "auth.me",
+    "auth.redirectToLogin",
+    "auth.register",
+    "auth.resendOtp",
+    "auth.resetPassword",
+    "auth.resetPasswordRequest",
+    "auth.setToken",
+    "auth.updateMe",
+    "auth.verifyOtp",
+    "connectors",
+    "entities.User",
+    "entities.bulkCreate",
+    "entities.create",
+    "entities.filter",
+    "entities.get",
+    "entities.list",
+    "entities.update",
+    "functions.invoke",
+    "integrations.Core.InvokeLLM",
+    "integrations.Core.UploadFile",
+    "integrations.Core.other"
+   ],
+   "surfaces_functions": [
+    "asServiceRole",
+    "auth.me",
+    "connectors",
+    "createClientFromRequest",
+    "entities.User",
+    "entities.create",
+    "entities.deleteMany",
+    "entities.filter",
+    "entities.update"
+   ]
+  }
+ },
+ "yuridufresne/monplanfin": {
+  "doctor": {
+   "surfaces_frontend": [],
+   "surfaces_functions": [
+    "auth.me",
+    "createClientFromRequest"
+   ],
+   "entity_count": 11,
+   "entities_with_rls": 9,
+   "backend_function_count": 2,
+   "calls": 3
+  },
+  "grep": {
+   "surfaces_frontend": [
+    "agents",
+    "auth.isAuthenticated",
+    "auth.logout",
+    "auth.me",
+    "auth.redirectToLogin",
+    "entities.User",
+    "entities.bulkCreate",
+    "entities.create",
+    "entities.delete",
+    "entities.dynamicName",
+    "entities.filter",
+    "entities.list",
+    "entities.update",
+    "functions.invoke",
+    "integrations.Core.InvokeLLM"
+   ],
+   "surfaces_functions": [
+    "auth.me",
+    "createClientFromRequest"
+   ]
+  }
+ },
+ "omer1804/atlas_tco": {
+  "doctor": {
+   "surfaces_frontend": [
+    "app.getPublicSettings",
+    "auth.logout",
+    "auth.me",
+    "auth.redirectToLogin",
+    "entities.create"
+   ],
+   "surfaces_functions": [],
+   "entity_count": 2,
+   "entities_with_rls": 0,
+   "backend_function_count": 0,
+   "calls": 7
+  },
+  "grep": {
+   "surfaces_frontend": [
+    "app.getPublicSettings",
+    "auth.isAuthenticated",
+    "auth.logout",
+    "auth.me",
+    "auth.redirectToLogin",
+    "entities.create"
+   ],
+   "surfaces_functions": []
+  }
+ },
+ "Bunnycukino/base44-project": {
+  "doctor": {
+   "surfaces_frontend": [
+    "auth.me",
+    "entities.create",
+    "entities.delete",
+    "entities.list",
+    "entities.update"
+   ],
+   "surfaces_functions": [],
+   "entity_count": 0,
+   "entities_with_rls": 0,
+   "backend_function_count": 0,
+   "calls": 16
+  },
+  "grep": {
+   "surfaces_frontend": [
+    "auth.me",
+    "entities.create",
+    "entities.delete",
+    "entities.list",
+    "entities.update"
+   ],
+   "surfaces_functions": []
+  }
+ },
+ "larrydizon/cellwatch-workforce": {
+  "doctor": {
+   "surfaces_frontend": [
+    "agents",
+    "app.getPublicSettings",
+    "asServiceRole",
+    "auth.loginWithProvider",
+    "auth.logout",
+    "auth.me",
+    "auth.redirectToLogin",
+    "auth.register",
+    "auth.resendOtp",
+    "auth.resetPassword",
+    "auth.resetPasswordRequest",
+    "auth.setToken",
+    "auth.verifyOtp",
+    "entities.aggregate",
+    "entities.bulkCreate",
+    "entities.count",
+    "entities.create",
+    "entities.cursorPage",
+    "entities.delete",
+    "entities.filter",
+    "entities.get",
+    "entities.list",
+    "entities.subscribe",
+    "entities.update",
+    "functions.invoke",
+    "integrations.Core.UploadFile",
+    "integrations.Core.UploadPrivateFile",
+    "integrations.Core.other",
+    "users.inviteUser"
+   ],
+   "surfaces_functions": [
+    "asServiceRole",
+    "auth.me",
+    "createClientFromRequest",
+    "entities.User",
+    "entities.aggregate",
+    "entities.count",
+    "entities.create",
+    "entities.cursorPage",
+    "entities.delete",
+    "entities.deleteMany",
+    "entities.filter",
+    "entities.get",
+    "entities.list",
+    "entities.update",
+    "integrations.Core.CreateFileSignedUrl",
+    "integrations.Core.InvokeLLM",
+    "integrations.Core.SendEmail",
+    "integrations.Core.UploadPrivateFile",
+    "users.inviteUser"
+   ],
+   "entity_count": 25,
+   "entities_with_rls": 24,
+   "backend_function_count": 23,
+   "calls": 651
+  },
+  "grep": {
+   "surfaces_frontend": [
+    "agents",
+    "app.getPublicSettings",
+    "asServiceRole",
+    "auth.isAuthenticated",
+    "auth.loginWithProvider",
+    "auth.logout",
+    "auth.me",
+    "auth.redirectToLogin",
+    "auth.register",
+    "auth.resendOtp",
+    "auth.resetPassword",
+    "auth.resetPasswordRequest",
+    "auth.setToken",
+    "auth.verifyOtp",
+    "entities.User",
+    "entities.aggregate",
+    "entities.bulkCreate",
+    "entities.count",
+    "entities.create",
+    "entities.delete",
+    "entities.filter",
+    "entities.get",
+    "entities.list",
+    "entities.subscribe",
+    "entities.update",
+    "functions.invoke",
+    "integrations.Core.SendEmail",
+    "integrations.Core.UploadFile",
+    "integrations.Core.UploadPrivateFile",
+    "integrations.Core.other",
+    "users.inviteUser"
+   ],
+   "surfaces_functions": [
+    "asServiceRole",
+    "auth.me",
+    "createClientFromRequest",
+    "entities.User",
+    "entities.aggregate",
+    "entities.count",
+    "entities.create",
+    "entities.delete",
+    "entities.deleteMany",
+    "entities.filter",
+    "entities.get",
+    "entities.list",
+    "entities.update",
+    "integrations.Core.CreateFileSignedUrl",
+    "integrations.Core.InvokeLLM",
+    "integrations.Core.SendEmail",
+    "integrations.Core.UploadPrivateFile",
+    "users.inviteUser"
+   ]
+  }
+ },
+ "nomi-is-a-kitten/echo_v2": {
+  "doctor": {
+   "surfaces_frontend": [
+    "app.getPublicSettings",
+    "appLogs",
+    "auth.logout",
+    "auth.me",
+    "auth.redirectToLogin",
+    "auth.updateMe",
+    "entities.User",
+    "entities.create",
+    "entities.delete",
+    "entities.filter",
+    "entities.list",
+    "integrations.Core.GenerateImage",
+    "integrations.Core.InvokeLLM"
+   ],
+   "surfaces_functions": [],
+   "entity_count": 0,
+   "entities_with_rls": 0,
+   "backend_function_count": 0,
+   "calls": 51
+  },
+  "grep": {
+   "surfaces_frontend": [
+    "app.getPublicSettings",
+    "appLogs",
+    "auth.logout",
+    "auth.me",
+    "auth.redirectToLogin",
+    "auth.updateMe",
+    "entities.User",
+    "entities.create",
+    "entities.delete",
+    "entities.filter",
+    "entities.list",
+    "integrations.Core.GenerateImage",
+    "integrations.Core.InvokeLLM"
+   ],
+   "surfaces_functions": []
+  }
+ },
+ "tkandaga/ictl-presentation": {
+  "doctor": {
+   "surfaces_frontend": [
+    "app.getPublicSettings",
+    "auth.logout",
+    "auth.me",
+    "auth.redirectToLogin",
+    "functions.invoke",
+    "integrations.Core.other"
+   ],
+   "surfaces_functions": [
+    "asServiceRole",
+    "auth.me",
+    "connectors",
+    "createClientFromRequest",
+    "entities.create",
+    "entities.list",
+    "entities.update"
+   ],
+   "entity_count": 2,
+   "entities_with_rls": 0,
+   "backend_function_count": 8,
+   "calls": 54
+  },
+  "grep": {
+   "surfaces_frontend": [
+    "app.getPublicSettings",
+    "auth.isAuthenticated",
+    "auth.logout",
+    "auth.me",
+    "auth.redirectToLogin",
+    "functions.invoke",
+    "integrations.Core.other"
+   ],
+   "surfaces_functions": [
+    "asServiceRole",
+    "auth.me",
+    "connectors",
+    "createClientFromRequest",
+    "entities.create",
+    "entities.list",
+    "entities.update"
+   ]
+  }
+ },
+ "CandoraSociety/nexus-hub": {
+  "doctor": {
+   "surfaces_frontend": [
+    "agents",
+    "app.getPublicSettings",
+    "auth.logout",
+    "auth.me",
+    "auth.redirectToLogin",
+    "entities.create",
+    "entities.delete",
+    "entities.filter",
+    "entities.get",
+    "entities.list",
+    "entities.update",
+    "functions.invoke",
+    "integrations.Core.ExtractDataFromUploadedFile",
+    "integrations.Core.SendEmail",
+    "integrations.Core.UploadFile"
+   ],
+   "surfaces_functions": [
+    "asServiceRole",
+    "createClientFromRequest",
+    "entities.create",
+    "entities.filter",
+    "entities.list",
+    "entities.update",
+    "functions.invoke",
+    "integrations.Core.SendEmail"
+   ],
+   "entity_count": 12,
+   "entities_with_rls": 0,
+   "backend_function_count": 5,
+   "calls": 105
+  },
+  "grep": {
+   "surfaces_frontend": [
+    "agents",
+    "app.getPublicSettings",
+    "auth.logout",
+    "auth.me",
+    "auth.redirectToLogin",
+    "entities.create",
+    "entities.delete",
+    "entities.filter",
+    "entities.get",
+    "entities.list",
+    "entities.update",
+    "functions.invoke",
+    "integrations.Core.ExtractDataFromUploadedFile",
+    "integrations.Core.SendEmail",
+    "integrations.Core.UploadFile"
+   ],
+   "surfaces_functions": [
+    "asServiceRole",
+    "createClientFromRequest",
+    "entities.create",
+    "entities.filter",
+    "entities.list",
+    "entities.update",
+    "functions.invoke",
+    "integrations.Core.SendEmail"
+   ]
+  }
+ },
+ "blu-geek/easy-rent-auto": {
+  "doctor": {
+   "surfaces_frontend": [
+    "app.getPublicSettings",
+    "appLogs",
+    "auth.logout",
+    "auth.me",
+    "auth.redirectToLogin",
+    "entities.create"
+   ],
+   "surfaces_functions": [],
+   "entity_count": 2,
+   "entities_with_rls": 0,
+   "backend_function_count": 0,
+   "calls": 9
+  },
+  "grep": {
+   "surfaces_frontend": [
+    "app.getPublicSettings",
+    "appLogs",
+    "auth.isAuthenticated",
+    "auth.logout",
+    "auth.me",
+    "auth.redirectToLogin",
+    "entities.create"
+   ],
+   "surfaces_functions": []
+  }
+ },
+ "tonyboom3d/Kan-bonim-booking-flow": {
+  "doctor": {
+   "surfaces_frontend": [],
+   "surfaces_functions": [],
+   "entity_count": 4,
+   "entities_with_rls": 0,
+   "backend_function_count": 0,
+   "calls": 0
+  },
+  "grep": {
+   "surfaces_frontend": [],
+   "surfaces_functions": []
+  }
+ }
+}

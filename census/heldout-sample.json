@@ -1,0 +1,402 @@
+[
+ {
+  "repo": "fraasa/base44_enablescotland",
+  "sdk": "^0.8.40",
+  "dir": "corpus/fraasa__base44_enablescotland"
+ },
+ {
+  "repo": "BrainCodex-e/promptoria-ai",
+  "sdk": "^0.8.54",
+  "dir": "corpus/BrainCodex-e__promptoria-ai"
+ },
+ {
+  "repo": "jaythekid-web/playgroundsound",
+  "sdk": "^0.8.43",
+  "dir": "corpus/jaythekid-web__playgroundsound"
+ },
+ {
+  "repo": "seeoiltank/herd-health-hub",
+  "sdk": "^0.8.42",
+  "dir": "corpus/seeoiltank__herd-health-hub"
+ },
+ {
+  "repo": "rawan28/rebrain",
+  "sdk": "^0.8.53",
+  "dir": "corpus/rawan28__rebrain"
+ },
+ {
+  "repo": "hzsecx/lithic-monolith",
+  "sdk": "^0.8.27",
+  "dir": "corpus/hzsecx__lithic-monolith"
+ },
+ {
+  "repo": "sandoliramonpilot/rsandoli_traning-demo",
+  "sdk": "^0.8.63",
+  "dir": "corpus/sandoliramonpilot__rsandoli_traning-demo"
+ },
+ {
+  "repo": "jourdanlabs/yumlist",
+  "sdk": "^0.8.67",
+  "dir": "corpus/jourdanlabs__yumlist"
+ },
+ {
+  "repo": "tmurphy9000/Stand-Tall-Booking",
+  "sdk": "^0.8.49",
+  "dir": "corpus/tmurphy9000__Stand-Tall-Booking"
+ },
+ {
+  "repo": "5vcybbv2hx-debug/bartune",
+  "sdk": "^0.8.64",
+  "dir": "corpus/5vcybbv2hx-debug__bartune"
+ },
+ {
+  "repo": "prevostdylan89-cmd/puzzleworld",
+  "sdk": "^0.8.49",
+  "dir": "corpus/prevostdylan89-cmd__puzzleworld"
+ },
+ {
+  "repo": "heboah5-tech/zainflow",
+  "sdk": "^0.8.32",
+  "dir": "corpus/heboah5-tech__zainflow"
+ },
+ {
+  "repo": "Bilalkan88/key-win-ai-copy",
+  "sdk": "^0.8.3",
+  "dir": "corpus/Bilalkan88__key-win-ai-copy"
+ },
+ {
+  "repo": "elvisburrniku/clientlly-erp",
+  "sdk": "^0.8.50",
+  "dir": "corpus/elvisburrniku__clientlly-erp"
+ },
+ {
+  "repo": "efonnegra98/pitchnode-capital-os",
+  "sdk": "^0.8.67",
+  "dir": "corpus/efonnegra98__pitchnode-capital-os"
+ },
+ {
+  "repo": "bibaboba991james-art/k2222d444l-precision222222211999876",
+  "sdk": "^0.8.30",
+  "dir": "corpus/bibaboba991james-art__k2222d444l-precision222222211999876"
+ },
+ {
+  "repo": "paulfinchpediatrics-ux/nightingale",
+  "sdk": "^0.8.26",
+  "dir": "corpus/paulfinchpediatrics-ux__nightingale"
+ },
+ {
+  "repo": "XTREME-SYSTEMS/xtreme-ai-v2",
+  "sdk": "^0.8.67",
+  "dir": "corpus/XTREME-SYSTEMS__xtreme-ai-v2"
+ },
+ {
+  "repo": "palle-dev/spedition-leben",
+  "sdk": "^0.8.67",
+  "dir": "corpus/palle-dev__spedition-leben"
+ },
+ {
+  "repo": "leturton1-sketch/t-level-pathfinder-health",
+  "sdk": "^0.8.59",
+  "dir": "corpus/leturton1-sketch__t-level-pathfinder-health"
+ },
+ {
+  "repo": "certifiedcodeteam/wordle-daily",
+  "sdk": "^0.8.40",
+  "dir": "corpus/certifiedcodeteam__wordle-daily"
+ },
+ {
+  "repo": "Ame-Acessorios-Pet/shopify-ame",
+  "sdk": "^0.8.26",
+  "dir": "corpus/Ame-Acessorios-Pet__shopify-ame"
+ },
+ {
+  "repo": "bubstudios/gridiron-78",
+  "sdk": "^0.8.35",
+  "dir": "corpus/bubstudios__gridiron-78"
+ },
+ {
+  "repo": "p-Limbo1996/game-vault",
+  "sdk": "^0.8.48",
+  "dir": "corpus/p-Limbo1996__game-vault"
+ },
+ {
+  "repo": "Chouksey-Arnav/smartcricai",
+  "sdk": "^0.8.31",
+  "dir": "corpus/Chouksey-Arnav__smartcricai"
+ },
+ {
+  "repo": "barbaracohenguilhem/studdy",
+  "sdk": "^0.8.67",
+  "dir": "corpus/barbaracohenguilhem__studdy"
+ },
+ {
+  "repo": "jackytanwh/hopefordogstraining",
+  "sdk": "^0.8.65",
+  "dir": "corpus/jackytanwh__hopefordogstraining"
+ },
+ {
+  "repo": "albertiagency/chelsea-alberti-creative-portfolio",
+  "sdk": "^0.8.64",
+  "dir": "corpus/albertiagency__chelsea-alberti-creative-portfolio"
+ },
+ {
+  "repo": "Afeezee/daily-horizons",
+  "sdk": "^0.8.65",
+  "dir": "corpus/Afeezee__daily-horizons"
+ },
+ {
+  "repo": "jeancouture-creator/vinted-pro-manager",
+  "sdk": "^0.8.3",
+  "dir": "corpus/jeancouture-creator__vinted-pro-manager"
+ },
+ {
+  "repo": "ajmalsamuel-maker/fts.money-platfrom",
+  "sdk": "^0.8.50",
+  "dir": "corpus/ajmalsamuel-maker__fts.money-platfrom"
+ },
+ {
+  "repo": "guarango/Care-Flow26",
+  "sdk": "^0.8.67",
+  "dir": "corpus/guarango__Care-Flow26"
+ },
+ {
+  "repo": "aboodmzfrt-crypto/roast-my-website",
+  "sdk": "^0.8.42",
+  "dir": "corpus/aboodmzfrt-crypto__roast-my-website"
+ },
+ {
+  "repo": "vertriebo-com/vertriebo",
+  "sdk": "^0.8.30",
+  "dir": "corpus/vertriebo-com__vertriebo"
+ },
+ {
+  "repo": "norevok/KroneAmmesso",
+  "sdk": "^0.8.26",
+  "dir": "corpus/norevok__KroneAmmesso"
+ },
+ {
+  "repo": "lordsac26-web/mom-go-here",
+  "sdk": "^0.8.55",
+  "dir": "corpus/lordsac26-web__mom-go-here"
+ },
+ {
+  "repo": "Shamnath16/H2H-F1-telemetry",
+  "sdk": "^0.8.44",
+  "dir": "corpus/Shamnath16__H2H-F1-telemetry"
+ },
+ {
+  "repo": "WeWatchYourWebsite/base44-invoice-generator",
+  "sdk": "^0.8.30",
+  "dir": "corpus/WeWatchYourWebsite__base44-invoice-generator"
+ },
+ {
+  "repo": "fluxxdigital123-maker/agency-admin",
+  "sdk": "^0.8.53",
+  "dir": "corpus/fluxxdigital123-maker__agency-admin"
+ },
+ {
+  "repo": "ipooja0920/Chat2DB",
+  "sdk": "^0.8.27",
+  "dir": "corpus/ipooja0920__Chat2DB"
+ },
+ {
+  "repo": "ezekiel1984/mathbits",
+  "sdk": "^0.8.0",
+  "dir": "corpus/ezekiel1984__mathbits"
+ },
+ {
+  "repo": "vincidental/akar",
+  "sdk": "^0.8.63",
+  "dir": "corpus/vincidental__akar"
+ },
+ {
+  "repo": "SheppCrafd/zmanim-today",
+  "sdk": "^0.8.49",
+  "dir": "corpus/SheppCrafd__zmanim-today"
+ },
+ {
+  "repo": "ileenfan/freelanceflow",
+  "sdk": "^0.8.0",
+  "dir": "corpus/ileenfan__freelanceflow"
+ },
+ {
+  "repo": "asifiqbal251/travelup",
+  "sdk": "^0.8.67",
+  "dir": "corpus/asifiqbal251__travelup"
+ },
+ {
+  "repo": "guilhermetkotz-gif/portal-voxx",
+  "sdk": "^0.8.64",
+  "dir": "corpus/guilhermetkotz-gif__portal-voxx"
+ },
+ {
+  "repo": "sebastiansztangierski/ancestral-scribe",
+  "sdk": "^0.8.0",
+  "dir": "corpus/sebastiansztangierski__ancestral-scribe"
+ },
+ {
+  "repo": "nanorivera/ecocarga-cr",
+  "sdk": "^0.8.56",
+  "dir": "corpus/nanorivera__ecocarga-cr"
+ },
+ {
+  "repo": "CandoraSociety/beacon-hub-admin",
+  "sdk": "^0.8.48",
+  "dir": "corpus/CandoraSociety__beacon-hub-admin"
+ },
+ {
+  "repo": "Stmweb/taper-payer",
+  "sdk": "^0.8.26",
+  "dir": "corpus/Stmweb__taper-payer"
+ },
+ {
+  "repo": "Dionesoares/personalnexus",
+  "sdk": "^0.8.62",
+  "dir": "corpus/Dionesoares__personalnexus"
+ },
+ {
+  "repo": "dorisxiao1029/flightG",
+  "sdk": "^0.8.40",
+  "dir": "corpus/dorisxiao1029__flightG"
+ },
+ {
+  "repo": "pallepraneeth07-art/prakashestates",
+  "sdk": "^0.8.37",
+  "dir": "corpus/pallepraneeth07-art__prakashestates"
+ },
+ {
+  "repo": "a14728594-cyber/booknudge",
+  "sdk": "^0.8.46",
+  "dir": "corpus/a14728594-cyber__booknudge"
+ },
+ {
+  "repo": "hanchengfeng-beep/clawarena",
+  "sdk": "^0.8.48",
+  "dir": "corpus/hanchengfeng-beep__clawarena"
+ },
+ {
+  "repo": "aseckpro82/une-chanson-pour-toi",
+  "sdk": "^0.8.67",
+  "dir": "corpus/aseckpro82__une-chanson-pour-toi"
+ },
+ {
+  "repo": "Anais-mouelhi/juridik",
+  "sdk": "^0.8.39",
+  "dir": "corpus/Anais-mouelhi__juridik"
+ },
+ {
+  "repo": "Ashishvemisetty/payping",
+  "sdk": "^0.8.3",
+  "dir": "corpus/Ashishvemisetty__payping"
+ },
+ {
+  "repo": "ionykeni/glowop",
+  "sdk": "^0.8.64",
+  "dir": "corpus/ionykeni__glowop"
+ },
+ {
+  "repo": "zoyashahid2492-cloud/gitsync-pro-copy",
+  "sdk": "^0.8.48",
+  "dir": "corpus/zoyashahid2492-cloud__gitsync-pro-copy"
+ },
+ {
+  "repo": "Todd6590/erisa-pilot",
+  "sdk": "^0.8.48",
+  "dir": "corpus/Todd6590__erisa-pilot"
+ },
+ {
+  "repo": "plusanalytic/flowdemand",
+  "sdk": "^0.8.41",
+  "dir": "corpus/plusanalytic__flowdemand"
+ },
+ {
+  "repo": "BarNeyBlaster/FrankPlayoffs",
+  "sdk": "^0.8.41",
+  "dir": "corpus/BarNeyBlaster__FrankPlayoffs"
+ },
+ {
+  "repo": "CandoraSociety/candora-ledger",
+  "sdk": "^0.8.31",
+  "dir": "corpus/CandoraSociety__candora-ledger"
+ },
+ {
+  "repo": "Jmcbride8/DasKapitalist",
+  "sdk": "^0.8.34",
+  "dir": "corpus/Jmcbride8__DasKapitalist"
+ },
+ {
+  "repo": "Aditi3812/Dhrupad-Music-Club",
+  "sdk": "^0.8.26",
+  "dir": "corpus/Aditi3812__Dhrupad-Music-Club"
+ },
+ {
+  "repo": "maya5768/testhub-copy",
+  "sdk": "^0.8.34",
+  "dir": "corpus/maya5768__testhub-copy"
+ },
+ {
+  "repo": "benamaryannispro-max/ia-pronos-foot",
+  "sdk": "^0.8.49",
+  "dir": "corpus/benamaryannispro-max__ia-pronos-foot"
+ },
+ {
+  "repo": "Techiee78/scrims.ff",
+  "sdk": "^0.8.64",
+  "dir": "corpus/Techiee78__scrims.ff"
+ },
+ {
+  "repo": "cybernetinfoseg/NOC_Monitor",
+  "sdk": "^0.8.32",
+  "dir": "corpus/cybernetinfoseg__NOC_Monitor"
+ },
+ {
+  "repo": "wscott2k26/linguaquest-app",
+  "sdk": "^0.8.44",
+  "dir": "corpus/wscott2k26__linguaquest-app"
+ },
+ {
+  "repo": "yuridufresne/monplanfin",
+  "sdk": "^0.8.35",
+  "dir": "corpus/yuridufresne__monplanfin"
+ },
+ {
+  "repo": "omer1804/atlas_tco",
+  "sdk": "^0.8.67",
+  "dir": "corpus/omer1804__atlas_tco"
+ },
+ {
+  "repo": "Bunnycukino/base44-project",
+  "sdk": "^0.1.2",
+  "dir": "corpus/Bunnycukino__base44-project"
+ },
+ {
+  "repo": "larrydizon/cellwatch-workforce",
+  "sdk": "^0.8.67",
+  "dir": "corpus/larrydizon__cellwatch-workforce"
+ },
+ {
+  "repo": "nomi-is-a-kitten/echo_v2",
+  "sdk": "^0.8.39",
+  "dir": "corpus/nomi-is-a-kitten__echo_v2"
+ },
+ {
+  "repo": "tkandaga/ictl-presentation",
+  "sdk": "^0.8.52",
+  "dir": "corpus/tkandaga__ictl-presentation"
+ },
+ {
+  "repo": "CandoraSociety/nexus-hub",
+  "sdk": "^0.8.32",
+  "dir": "corpus/CandoraSociety__nexus-hub"
+ },
+ {
+  "repo": "blu-geek/easy-rent-auto",
+  "sdk": "^0.8.44",
+  "dir": "corpus/blu-geek__easy-rent-auto"
+ },
+ {
+  "repo": "tonyboom3d/Kan-bonim-booking-flow",
+  "sdk": "^0.8.0",
+  "dir": "corpus/tonyboom3d__Kan-bonim-booking-flow"
+ }
+]
