@@ -18,7 +18,7 @@ point them at this server instead of base44.app, and the data lives in your own 
 | claim | how it is checked |
 |---|---|
 | The unmodified SDK works against this server | `test/parity.test.ts` drives `@base44/sdk` 0.8.67 from npm. Every response is validated with ajv against JSON schemas generated from the SDK's own `.d.ts` types. **24 of 24 supported surfaces pass.** 6 unsupported surfaces fail loudly (501), never silently. |
-| Filters mean what they mean on Base44 (Mongo semantics) | `test/filter.test.ts`: hand cases, plus **400 random filters per run** compared with mingo as the reference. A deliberately broken `$ne` was caught in 41 runs. |
+| Filters mean what they mean on Base44 (Mongo semantics) | `test/filter.test.ts`: hand cases, plus **400 random filters per run** compared with mingo as the reference. A deliberately broken `$ne` was caught on the 41st random case. |
 | Row rules hold | anonymous writes, cross-user writes and forged `created_by_id` are **rejected** (`test/sdk-entities.test.ts`). Field-level rules hide and protect fields. |
 | A real exported app runs | an MIT Base44 export, built with **0 source edits**, passes a Chrome e2e of **7 of 7 steps with 0 API errors** (see Proof). |
 | base44-doctor finds the SDK calls | frozen before labelling. On 80 held-out public repos it scored **precision 0.982 / recall 0.980**, against 0.936 / 0.978 for a naive grep (see Census). |
